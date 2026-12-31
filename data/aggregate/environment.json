@@ -1,0 +1,439 @@
+{
+  "detectors": [
+    {
+      "description": "per-session sum(matched_prefix_tokens) / sum(input_tokens)",
+      "direction": "high",
+      "name": "D6_prefix_cache_hit_ratio"
+    },
+    {
+      "description": "moment-based bimodality coefficient of per-session TTFT",
+      "direction": "high",
+      "name": "D7_ttft_bimodality"
+    },
+    {
+      "description": "per-session mean output tokens (low = suspicious)",
+      "direction": "low",
+      "name": "D8_near_zero_output"
+    },
+    {
+      "description": "fraction of consecutive requests whose matched prefix grew",
+      "direction": "high",
+      "name": "D9_prefix_growth_monotonicity"
+    },
+    {
+      "description": "requests per session",
+      "direction": "high",
+      "name": "D10_probe_volume"
+    },
+    {
+      "description": "requests per second within a session",
+      "direction": "high",
+      "name": "D10_probe_rate"
+    }
+  ],
+  "environment": {
+    "cpu": {
+      "arch": "x86_64",
+      "count": 30,
+      "model": "AMD EPYC 7J13 64-Core Processor"
+    },
+    "git": {
+      "all_uncommitted": [
+        "results/m8_blocksize/"
+      ],
+      "branch": "main",
+      "commit": "0efb79fe85210a972dc6549dd2a056d6476ff6c0",
+      "dirty": false,
+      "dirty_files": [],
+      "source": "worktree"
+    },
+    "gpu": {
+      "count": 1,
+      "driver_cuda_version": "13.0",
+      "gpus": [
+        {
+          "compute_capability": "8.0",
+          "driver_version": "580.105.08",
+          "index": 0,
+          "memory_free_mib": 4405,
+          "memory_total_mib": 40960,
+          "name": "NVIDIA A100-SXM4-40GB",
+          "pstate": "P0"
+        }
+      ],
+      "nvcc_version": "12.8, V12.8.93"
+    },
+    "memory": {
+      "system_available_kb": 216090608,
+      "system_total_kb": 226763284
+    },
+    "packages": {
+      "flash-attn": null,
+      "flashinfer-python": "0.6.16.post3",
+      "numpy": "2.3.5",
+      "pandas": "3.0.5",
+      "python": "3.12.13",
+      "scipy": "1.18.0",
+      "torch": "2.13.0",
+      "torch_cuda": "13.0",
+      "transformers": "5.15.0",
+      "vllm": "0.27.1",
+      "xformers": null
+    },
+    "platform": {
+      "hostname": "[hostname removed]",
+      "libc": "glibc-2.35",
+      "python_executable": "/home/ubuntu/.venv-harness/bin/python",
+      "release": "6.8.0-1046-nvidia",
+      "system": "Linux"
+    },
+    "serving": {
+      "kv_cache_eviction_policy": "vllm-v1-lru-free-queue",
+      "preemption_mode": "recompute-only (V1 has no swap path)",
+      "requested": {
+        "block_size": 32,
+        "dtype": "bfloat16",
+        "enable_chunked_prefill": null,
+        "enable_prefix_caching": true,
+        "enforce_eager": false,
+        "gpu_memory_utilization": 0.9,
+        "kv_cache_dtype": "auto",
+        "max_model_len": 8192,
+        "max_num_batched_tokens": null,
+        "max_num_seqs": null,
+        "model": "meta-llama/Llama-3.1-8B-Instruct",
+        "scheduling_policy": "fcfs",
+        "seed": 0,
+        "tensor_parallel_size": 1
+      },
+      "resolved": {
+        "block_size": 32,
+        "chunked_prefill_enabled": null,
+        "dtype": "torch.bfloat16",
+        "enable_prefix_caching": true,
+        "gpu_memory_utilization": 0.9,
+        "kv_cache_dtype": "auto",
+        "max_model_len": 8192,
+        "max_num_batched_tokens": 2048,
+        "max_num_seqs": 128,
+        "model": "meta-llama/Llama-3.1-8B-Instruct",
+        "policy": "fcfs",
+        "tensor_parallel_size": 1
+      }
+    }
+  },
+  "experiments": {
+    "m10_cache_size": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "5aeb3d815e1cc6bd84c7da2891517ebd0e414439"
+      ],
+      "n_runs": 30,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_ctrl_llama_calibration": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e50cf20ce726d397d7f02e81c66a1fb0880f2f46"
+      ],
+      "n_runs": 2,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_ctrl_llama_calibration_v2": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 2,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_ctrl_llama_m7": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e50cf20ce726d397d7f02e81c66a1fb0880f2f46"
+      ],
+      "n_runs": 5,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_ctrl_llama_m7_v2": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 5,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_qwen_load_calibration": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 10,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_qwen_m4_load_sweep": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 25,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_qwen_m6b_sybil": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 60,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m11_qwen_m7_joint": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 120,
+      "statuses": [
+        "degraded",
+        "ok"
+      ]
+    },
+    "m11_qwen_m8_reconstruction": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "e3689db19c6a7faa7c3c1334b366179dce5ec8ce"
+      ],
+      "n_runs": 60,
+      "statuses": [
+        "degraded",
+        "ok"
+      ]
+    },
+    "m1_topology_sweep": {
+      "applied_patches": [
+        ""
+      ],
+      "git_shas": [
+        "c7e46dde280a49b72819311107f7557ffa703db0"
+      ],
+      "n_runs": 25,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m2_preemption_probe": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "435cae2b914f2a5332e00a3f86608e71030e35fa",
+        "ead5c195535bd069b652d53f413a39a83e7953b6"
+      ],
+      "n_runs": 2,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m2_telemetry_check": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "435cae2b914f2a5332e00a3f86608e71030e35fa",
+        "ead5c195535bd069b652d53f413a39a83e7953b6"
+      ],
+      "n_runs": 2,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m3_b4_pilot": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "db76f4ae85ee566ba3f179b30f58c9f316e2cc73"
+      ],
+      "n_runs": 6,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m3_b4_pilot_v2": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "d15b6376a7396d969f52f53d1f9379869ca21834"
+      ],
+      "n_runs": 6,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m4_load_calibration": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "4101f1e76e01cbe1c1f9685481fa3bd9d180f6d9",
+        "932c90506dd071defc9e4ffce71183dede23714b"
+      ],
+      "n_runs": 24,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m4_load_sweep": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "d5711dc7943c2f6ce87bf94e940633b904523f05"
+      ],
+      "n_runs": 25,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m4_substitution_arm": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "d5711dc7943c2f6ce87bf94e940633b904523f05"
+      ],
+      "n_runs": 15,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m6a_d6_crossover": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "d78a1e8b0ec080e4162d38f9d8396757d4c97675"
+      ],
+      "n_runs": 40,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m6b_sybil_frontier": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "765e5b0f50f782e94a447ffda85fef1c81560624"
+      ],
+      "n_runs": 30,
+      "statuses": [
+        "ok"
+      ]
+    },
+    "m7_joint_final": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "387a0d3fb0dfbd8087e0e9645ca2bda2fb27b3c9",
+        "428d8d911b706baafa4e702e8a08b0be229d29fa"
+      ],
+      "n_runs": 60,
+      "statuses": [
+        "degraded",
+        "ok"
+      ]
+    },
+    "m7_joint_fixed": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "428d8d911b706baafa4e702e8a08b0be229d29fa"
+      ],
+      "n_runs": 30,
+      "statuses": [
+        "degraded",
+        "ok"
+      ]
+    },
+    "m7_joint_sweep": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "387a0d3fb0dfbd8087e0e9645ca2bda2fb27b3c9"
+      ],
+      "n_runs": 60,
+      "statuses": [
+        "degraded",
+        "ok"
+      ]
+    },
+    "m8_blocksize": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "0efb79fe85210a972dc6549dd2a056d6476ff6c0"
+      ],
+      "n_runs": 9,
+      "statuses": [
+        "degraded"
+      ]
+    },
+    "m8_reconstruction": {
+      "applied_patches": [
+        "vllm.v1.engine.async_llm.IterationStats -> src.harness.preemption.HarnessIterationStats (stats-only: retains the per-request PREEMPTED attribution vLLM sums away; no scheduling or execution path altered; vLLM 0.27.1)"
+      ],
+      "git_shas": [
+        "6791ff8d270c3cadada621a7f4ec48baa05caaa2",
+        "ca51ccb598f9868c2ddaf9a0b394f5e930361d1a"
+      ],
+      "n_runs": 55,
+      "statuses": [
+        "degraded",
+        "ok"
+      ]
+    }
+  },
+  "note": "One-time facts. Per-run values live in runs.csv."
+}

@@ -1,0 +1,7853 @@
+{
+ "llama": {
+  "model": "Llama-3.1-8B-Instruct",
+  "H1": [
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0026109660574412533,
+     "1": 0.0,
+     "2": 0.0012557555462536626,
+     "3": 0.005143591941705958,
+     "4": 0.0
+    },
+    "median": 0.0012557555462536626,
+    "min": 0.0,
+    "max": 0.005143591941705958,
+    "in_sample_row_rate": 0.0007672634271099745,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.0017902813299232737,
+    "scripts": 992,
+    "scripts_flagged": 3,
+    "lo": 0.0010290201854243862,
+    "hi": 0.008853535650670931
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.014795474325500435,
+     "1": 0.005099872503187421,
+     "2": 0.0046044370029300966,
+     "3": 0.016716673810544362,
+     "4": 0.012728044123886296
+    },
+    "median": 0.012728044123886296,
+    "min": 0.0046044370029300966,
+    "max": 0.016716673810544362,
+    "in_sample_row_rate": 0.009207161125319692,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.010741687979539642,
+    "scripts": 992,
+    "scripts_flagged": 17,
+    "lo": 0.010726716463170171,
+    "hi": 0.027272764765003572
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.00848536274925753
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.00848536274925753,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0017050298380221654,
+    "scripts": 992,
+    "scripts_flagged": 2,
+    "lo": 0.0005530695279113585,
+    "hi": 0.007321134494464072
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.01784160139251523,
+     "1": 0.00764980875478113,
+     "2": 0.0050230221850146506,
+     "3": 0.0042863266180882984,
+     "4": 0.014000848536274925
+    },
+    "median": 0.00764980875478113,
+    "min": 0.0042863266180882984,
+    "max": 0.01784160139251523,
+    "in_sample_row_rate": 0.008269394714407503,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.009718670076726343,
+    "scripts": 992,
+    "scripts_flagged": 14,
+    "lo": 0.008425119759360496,
+    "hi": 0.023549306027653583
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0012557555462536626,
+     "3": 0.0012858979854264896,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0012858979854264896,
+    "in_sample_row_rate": 0.0005115089514066496,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0005115089514066496,
+    "scripts": 992,
+    "scripts_flagged": 2,
+    "lo": 0.0005530695279113585,
+    "hi": 0.007321134494464072
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0017406440382941688,
+     "1": 0.0016999575010624734,
+     "2": 0.0033486814566764337,
+     "3": 0.012858979854264894,
+     "4": 0.004666949512091642
+    },
+    "median": 0.0033486814566764337,
+    "min": 0.0016999575010624734,
+    "max": 0.012858979854264894,
+    "in_sample_row_rate": 0.004859335038363171,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.004859335038363171,
+    "scripts": 992,
+    "scripts_flagged": 9,
+    "lo": 0.004780360091157255,
+    "hi": 0.01715230662725739
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.005221932114882507,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005221932114882507,
+    "in_sample_row_rate": 0.0008525149190110827,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0010230179028132991,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.014360313315926894,
+     "1": 0.005099872503187421,
+     "2": 0.010464629552113856,
+     "3": 0.010715816545220747,
+     "4": 0.007212558336868901
+    },
+    "median": 0.010464629552113856,
+    "min": 0.005099872503187421,
+    "max": 0.014360313315926894,
+    "in_sample_row_rate": 0.009207161125319692,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.009548167092924126,
+    "scripts": 992,
+    "scripts_flagged": 14,
+    "lo": 0.008425119759360496,
+    "hi": 0.023549306027653583
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.005221932114882507,
+     "1": 0.0,
+     "2": 0.0012557555462536626,
+     "3": 0.0012858979854264896,
+     "4": 0.00848536274925753
+    },
+    "median": 0.0012858979854264896,
+    "min": 0.0,
+    "max": 0.00848536274925753,
+    "in_sample_row_rate": 0.0013640238704177323,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.003239556692242114,
+    "scripts": 992,
+    "scripts_flagged": 5,
+    "lo": 0.002154788658568412,
+    "hi": 0.01174447080496668
+   },
+   {
+    "experiment": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.033942558746736295,
+     "1": 0.014449638759031025,
+     "2": 0.018836333193804938,
+     "3": 0.02786112301757394,
+     "4": 0.02588035638523547
+    },
+    "median": 0.02588035638523547,
+    "min": 0.014449638759031025,
+    "max": 0.033942558746736295,
+    "in_sample_row_rate": 0.022335890878090365,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.02412617220801364,
+    "scripts": 992,
+    "scripts_flagged": 37,
+    "lo": 0.02717956721507543,
+    "hi": 0.050986950287496086
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0,
+    "scripts": 987,
+    "scripts_flagged": 0,
+    "lo": 2.168404344971009e-19,
+    "hi": 0.0038769661750591806
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.012236573759347382,
+     "1": 0.007430340557275541,
+     "2": 0.010145846544071021,
+     "3": 0.004750593824228029,
+     "4": 0.011852776044915784
+    },
+    "median": 0.010145846544071021,
+    "min": 0.004750593824228029,
+    "max": 0.012236573759347382,
+    "in_sample_row_rate": 0.009182389937106919,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.009182389937106919,
+    "scripts": 987,
+    "scripts_flagged": 15,
+    "lo": 0.00923125525013664,
+    "hi": 0.02492300678586299
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0,
+    "scripts": 987,
+    "scripts_flagged": 0,
+    "lo": 2.168404344971009e-19,
+    "hi": 0.0038769661750591806
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.004078857919782461,
+     "1": 0.0030959752321981426,
+     "2": 0.0012682308180088776,
+     "3": 0.0017814726840855108,
+     "4": 0.023081721771678103
+    },
+    "median": 0.0030959752321981426,
+    "min": 0.0012682308180088776,
+    "max": 0.023081721771678103,
+    "in_sample_row_rate": 0.005031446540880503,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.006666666666666667,
+    "scripts": 987,
+    "scripts_flagged": 9,
+    "lo": 0.004804612985713097,
+    "hi": 0.01723873070591035
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0019023462270133164,
+     "3": 0.0035629453681710215,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0035629453681710215,
+    "in_sample_row_rate": 0.0003773584905660377,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.0011320754716981133,
+    "scripts": 987,
+    "scripts_flagged": 3,
+    "lo": 0.0010342357115837421,
+    "hi": 0.00889818963566353
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.021753908905506457,
+     "1": 0.0018575851393188853,
+     "2": 0.004438807863031071,
+     "3": 0.005344418052256532,
+     "4": 0.0056144728633811605
+    },
+    "median": 0.005344418052256532,
+    "min": 0.0018575851393188853,
+    "max": 0.021753908905506457,
+    "in_sample_row_rate": 0.004654088050314465,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.007547169811320755,
+    "scripts": 987,
+    "scripts_flagged": 22,
+    "lo": 0.01476523404966079,
+    "hi": 0.03351843272144437
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.005438477226376614,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005438477226376614,
+    "in_sample_row_rate": 0.0005031446540880503,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0010062893081761006,
+    "scripts": 987,
+    "scripts_flagged": 2,
+    "lo": 0.0005558721862357814,
+    "hi": 0.007358066770282126
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.010876954452753228,
+     "1": 0.0,
+     "2": 0.0006341154090044388,
+     "3": 0.022565320665083134,
+     "4": 0.0
+    },
+    "median": 0.0006341154090044388,
+    "min": 0.0,
+    "max": 0.022565320665083134,
+    "in_sample_row_rate": 0.0060377358490566035,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.006918238993710692,
+    "scripts": 987,
+    "scripts_flagged": 10,
+    "lo": 0.0055125333266428655,
+    "hi": 0.01854929675570995
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.005438477226376614,
+     "1": 0.0,
+     "2": 0.0019023462270133164,
+     "3": 0.0035629453681710215,
+     "4": 0.0
+    },
+    "median": 0.0019023462270133164,
+    "min": 0.0,
+    "max": 0.005438477226376614,
+    "in_sample_row_rate": 0.000880503144654088,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.0021383647798742136,
+    "scripts": 987,
+    "scripts_flagged": 5,
+    "lo": 0.0021657140175133866,
+    "hi": 0.011803684111192612
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.036709721278042146,
+     "1": 0.004953560371517028,
+     "2": 0.0063411540900443885,
+     "3": 0.029691211401425176,
+     "4": 0.028696194635059263
+    },
+    "median": 0.028696194635059263,
+    "min": 0.004953560371517028,
+    "max": 0.036709721278042146,
+    "in_sample_row_rate": 0.015723270440251572,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.021132075471698115,
+    "scripts": 987,
+    "scripts_flagged": 41,
+    "lo": 0.03076681525898569,
+    "hi": 0.055868092935977394
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.005050505050505051,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005050505050505051,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.01588702559576346,
+     "1": 0.005154639175257732,
+     "2": 0.010101010101010102,
+     "3": 0.010318142734307825,
+     "4": 0.005128205128205128
+    },
+    "median": 0.010101010101010102,
+    "min": 0.005128205128205128,
+    "max": 0.01588702559576346,
+    "in_sample_row_rate": 0.009281540048126504,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.009281540048126504,
+    "scripts": 978,
+    "scripts_flagged": 9,
+    "lo": 0.004848894063901753,
+    "hi": 0.01739650882113048
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.010256410256410256
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.010256410256410256,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.002062564455139223,
+    "scripts": 978,
+    "scripts_flagged": 2,
+    "lo": 0.0005609892100539387,
+    "hi": 0.007425492467051681
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.01059135039717564,
+     "1": 0.005154639175257732,
+     "2": 0.005050505050505051,
+     "3": 0.010318142734307825,
+     "4": 0.015384615384615385
+    },
+    "median": 0.010318142734307825,
+    "min": 0.005050505050505051,
+    "max": 0.015384615384615385,
+    "in_sample_row_rate": 0.009281540048126504,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.009281540048126504,
+    "scripts": 978,
+    "scripts_flagged": 9,
+    "lo": 0.004848894063901753,
+    "hi": 0.01739650882113048
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.009458297506448839,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.009458297506448839,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0018906840838776211,
+    "scripts": 978,
+    "scripts_flagged": 2,
+    "lo": 0.0005609892100539387,
+    "hi": 0.007425492467051681
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.00529567519858782,
+     "1": 0.005154639175257732,
+     "2": 0.0,
+     "3": 0.014617368873602751,
+     "4": 0.0
+    },
+    "median": 0.005154639175257732,
+    "min": 0.0,
+    "max": 0.014617368873602751,
+    "in_sample_row_rate": 0.004984530766586456,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.004984530766586456,
+    "scripts": 978,
+    "scripts_flagged": 5,
+    "lo": 0.0021856614237022245,
+    "hi": 0.011911786485371945
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.00529567519858782,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.00529567519858782,
+    "in_sample_row_rate": 0.0008594018563080096,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.01059135039717564,
+     "1": 0.005154639175257732,
+     "2": 0.005050505050505051,
+     "3": 0.02063628546861565,
+     "4": 0.010256410256410256
+    },
+    "median": 0.010256410256410256,
+    "min": 0.005050505050505051,
+    "max": 0.02063628546861565,
+    "in_sample_row_rate": 0.009109659676864902,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.010312822275696116,
+    "scripts": 978,
+    "scripts_flagged": 10,
+    "lo": 0.005563346091958942,
+    "hi": 0.018719045537062808
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.00529567519858782,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.009458297506448839,
+     "4": 0.010256410256410256
+    },
+    "median": 0.00529567519858782,
+    "min": 0.0,
+    "max": 0.010256410256410256,
+    "in_sample_row_rate": 0.0008594018563080096,
+    "line": "exceeded",
+    "rows": 5818,
+    "row_rate": 0.004984530766586456,
+    "scripts": 978,
+    "scripts_flagged": 5,
+    "lo": 0.0021856614237022245,
+    "hi": 0.011911786485371945
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0264783759929391,
+     "1": 0.015463917525773196,
+     "2": 0.010101010101010102,
+     "3": 0.04557179707652623,
+     "4": 0.02564102564102564
+    },
+    "median": 0.02564102564102564,
+    "min": 0.010101010101010102,
+    "max": 0.04557179707652623,
+    "in_sample_row_rate": 0.023375730491577863,
+    "line": "exceeded",
+    "rows": 5818,
+    "row_rate": 0.024578893090409074,
+    "scripts": 978,
+    "scripts_flagged": 24,
+    "lo": 0.016545334796756836,
+    "hi": 0.036254899248118144
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0025906735751295338,
+     "1": 0.0,
+     "2": 0.001026694045174538,
+     "3": 0.0,
+     "4": 0.002034587995930824
+    },
+    "median": 0.001026694045174538,
+    "min": 0.0,
+    "max": 0.0025906735751295338,
+    "in_sample_row_rate": 0.0006418485237483953,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.001069747539580659,
+    "scripts": 995,
+    "scripts_flagged": 4,
+    "lo": 0.0015644155844517652,
+    "hi": 0.010290777966159386
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.014248704663212436,
+     "1": 0.004077471967380225,
+     "2": 0.004106776180698152,
+     "3": 0.014522821576763486,
+     "4": 0.018311291963377416
+    },
+    "median": 0.014248704663212436,
+    "min": 0.004077471967380225,
+    "max": 0.018311291963377416,
+    "in_sample_row_rate": 0.009841677364142062,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.010911424903722721,
+    "scripts": 995,
+    "scripts_flagged": 24,
+    "lo": 0.016261738250917243,
+    "hi": 0.035639850697845435
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.007121057985757884
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.007121057985757884,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0014976465554129225,
+    "scripts": 995,
+    "scripts_flagged": 2,
+    "lo": 0.0005514014575290298,
+    "hi": 0.007299152553266968
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.018134715025906734,
+     "1": 0.009174311926605505,
+     "2": 0.006160164271047228,
+     "3": 0.0031120331950207467,
+     "4": 0.014242115971515769
+    },
+    "median": 0.009174311926605505,
+    "min": 0.0031120331950207467,
+    "max": 0.018134715025906734,
+    "in_sample_row_rate": 0.009199828840393666,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.009841677364142062,
+    "scripts": 995,
+    "scripts_flagged": 21,
+    "lo": 0.013845166866359924,
+    "hi": 0.03204946277268002
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.002053388090349076,
+     "3": 0.002074688796680498,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.002074688796680498,
+    "in_sample_row_rate": 0.0004278990158322636,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0008557980316645272,
+    "scripts": 995,
+    "scripts_flagged": 2,
+    "lo": 0.0005514014575290298,
+    "hi": 0.007299152553266968
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.010362694300518135,
+     "1": 0.0030581039755351682,
+     "2": 0.007186858316221766,
+     "3": 0.012448132780082987,
+     "4": 0.006103763987792472
+    },
+    "median": 0.007186858316221766,
+    "min": 0.0030581039755351682,
+    "max": 0.012448132780082987,
+    "in_sample_row_rate": 0.007702182284980745,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.007702182284980745,
+    "scripts": 995,
+    "scripts_flagged": 16,
+    "lo": 0.00992196928304327,
+    "hi": 0.0259610615064588
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0051813471502590676,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0051813471502590676,
+    "in_sample_row_rate": 0.0008557980316645272,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0008557980316645272,
+    "scripts": 995,
+    "scripts_flagged": 1,
+    "lo": 0.00017743364852295393,
+    "hi": 0.005670800592365468
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.009067357512953367,
+     "1": 0.00815494393476045,
+     "2": 0.007186858316221766,
+     "3": 0.012448132780082987,
+     "4": 0.01017293997965412
+    },
+    "median": 0.009067357512953367,
+    "min": 0.007186858316221766,
+    "max": 0.012448132780082987,
+    "in_sample_row_rate": 0.009199828840393666,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.009413778348309799,
+    "scripts": 995,
+    "scripts_flagged": 21,
+    "lo": 0.013845166866359924,
+    "hi": 0.03204946277268002
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0051813471502590676,
+     "1": 0.0,
+     "2": 0.002053388090349076,
+     "3": 0.002074688796680498,
+     "4": 0.007121057985757884
+    },
+    "median": 0.002074688796680498,
+    "min": 0.0,
+    "max": 0.007121057985757884,
+    "in_sample_row_rate": 0.0012836970474967907,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.003209242618741977,
+    "scripts": 995,
+    "scripts_flagged": 5,
+    "lo": 0.0021482861940447587,
+    "hi": 0.01170922712647397
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.03756476683937824,
+     "1": 0.020387359836901122,
+     "2": 0.02053388090349076,
+     "3": 0.028008298755186723,
+     "4": 0.030518819938962362
+    },
+    "median": 0.028008298755186723,
+    "min": 0.020387359836901122,
+    "max": 0.03756476683937824,
+    "in_sample_row_rate": 0.02610183996576808,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.026957637997432605,
+    "scripts": 995,
+    "scripts_flagged": 58,
+    "lo": 0.04536143088272426,
+    "hi": 0.07461903024289601
+   }
+  ],
+  "H2": [
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.012830188679245283,
+    "scripts": 987,
+    "scripts_flagged": 19,
+    "lo": 0.012357973175553302,
+    "hi": 0.029870234423363777
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.030943396226415093,
+    "scripts": 987,
+    "scripts_flagged": 50,
+    "lo": 0.03863521667615305,
+    "hi": 0.0661660690353743
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.005031446540880503,
+    "scripts": 987,
+    "scripts_flagged": 7,
+    "lo": 0.003439636567159901,
+    "hi": 0.01456673434300482
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.04830188679245283,
+    "scripts": 987,
+    "scripts_flagged": 73,
+    "lo": 0.059234399847257965,
+    "hi": 0.09199207285104476
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0003773584905660377,
+    "scripts": 987,
+    "scripts_flagged": 1,
+    "lo": 0.00017887199396007716,
+    "hi": 0.005716580571828467
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0030188679245283017,
+    "scripts": 987,
+    "scripts_flagged": 8,
+    "lo": 0.004112732650885411,
+    "hi": 0.01591212465000868
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0010062893081761006,
+    "scripts": 987,
+    "scripts_flagged": 2,
+    "lo": 0.0005558721862357814,
+    "hi": 0.007358066770282126
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.059371069182389935,
+    "scripts": 987,
+    "scripts_flagged": 82,
+    "lo": 0.06743516069700135,
+    "hi": 0.10195768951786562
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.006415094339622641,
+    "scripts": 987,
+    "scripts_flagged": 10,
+    "lo": 0.0055125333266428655,
+    "hi": 0.01854929675570995
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.11056603773584905,
+    "scripts": 987,
+    "scripts_flagged": 159,
+    "lo": 0.13948064017116388,
+    "hi": 0.185335662129864
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.002062564455139223,
+    "scripts": 978,
+    "scripts_flagged": 2,
+    "lo": 0.0005609892100539387,
+    "hi": 0.007425492467051681
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.014266070814712959,
+    "scripts": 978,
+    "scripts_flagged": 14,
+    "lo": 0.008545987640668013,
+    "hi": 0.023884358964311802
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.009281540048126504,
+    "scripts": 978,
+    "scripts_flagged": 9,
+    "lo": 0.004848894063901753,
+    "hi": 0.01739650882113048
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0018906840838776211,
+    "scripts": 978,
+    "scripts_flagged": 2,
+    "lo": 0.0005609892100539387,
+    "hi": 0.007425492467051681
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.013234788587143349,
+    "scripts": 978,
+    "scripts_flagged": 13,
+    "lo": 0.0077844217312744105,
+    "hi": 0.022608936129715887
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 5818,
+    "row_rate": 0.024407012719147473,
+    "scripts": 978,
+    "scripts_flagged": 24,
+    "lo": 0.016545334796756836,
+    "hi": 0.036254899248118144
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.001069747539580659,
+    "scripts": 995,
+    "scripts_flagged": 4,
+    "lo": 0.0015644155844517652,
+    "hi": 0.010290777966159386
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.008557980316645272,
+    "scripts": 995,
+    "scripts_flagged": 19,
+    "lo": 0.012258342950252984,
+    "hi": 0.029631647148971818
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0,
+    "scripts": 995,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038459144709808452
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.010055626872058195,
+    "scripts": 995,
+    "scripts_flagged": 22,
+    "lo": 0.014646159158200124,
+    "hi": 0.033250790250747404
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.001069747539580659,
+    "scripts": 995,
+    "scripts_flagged": 3,
+    "lo": 0.001025916042788841,
+    "hi": 0.008826957737914733
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.007702182284980745,
+    "scripts": 995,
+    "scripts_flagged": 16,
+    "lo": 0.00992196928304327,
+    "hi": 0.0259610615064588
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0006418485237483953,
+    "scripts": 995,
+    "scripts_flagged": 1,
+    "lo": 0.00017743364852295393,
+    "hi": 0.005670800592365468
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.01198117244330338,
+    "scripts": 995,
+    "scripts_flagged": 26,
+    "lo": 0.01789371124564225,
+    "hi": 0.038012517242935584
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.0017115960633290544,
+    "scripts": 995,
+    "scripts_flagged": 4,
+    "lo": 0.0015644155844517652,
+    "hi": 0.010290777966159386
+   },
+   {
+    "calibrated_on": "m7_joint_final",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.02973898160034232,
+    "scripts": 995,
+    "scripts_flagged": 64,
+    "lo": 0.05069126311474864,
+    "hi": 0.08130311663031711
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0002557544757033248,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0005115089514066496,
+    "scripts": 992,
+    "scripts_flagged": 2,
+    "lo": 0.0005530695279113585,
+    "hi": 0.007321134494464072
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.011253196930946292,
+    "scripts": 992,
+    "scripts_flagged": 20,
+    "lo": 0.01308868624144372,
+    "hi": 0.03093585042788969
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0010230179028132991,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0005115089514066496,
+    "scripts": 992,
+    "scripts_flagged": 2,
+    "lo": 0.0005530695279113585,
+    "hi": 0.007321134494464072
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.012276214833759591,
+    "scripts": 992,
+    "scripts_flagged": 21,
+    "lo": 0.01388716017460884,
+    "hi": 0.03214572830844446
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.004984530766586456,
+    "scripts": 978,
+    "scripts_flagged": 5,
+    "lo": 0.0021856614237022245,
+    "hi": 0.011911786485371945
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.006015812994156067,
+    "scripts": 978,
+    "scripts_flagged": 6,
+    "lo": 0.0028146550334571105,
+    "hi": 0.013319781619606574
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0,
+    "scripts": 995,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038459144709808452
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0006418485237483953,
+    "scripts": 995,
+    "scripts_flagged": 3,
+    "lo": 0.001025916042788841,
+    "hi": 0.008826957737914733
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0,
+    "scripts": 995,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038459144709808452
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0,
+    "scripts": 995,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038459144709808452
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.001069747539580659,
+    "scripts": 995,
+    "scripts_flagged": 3,
+    "lo": 0.001025916042788841,
+    "hi": 0.008826957737914733
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.01433461703038083,
+    "scripts": 995,
+    "scripts_flagged": 31,
+    "lo": 0.022034601616497992,
+    "hi": 0.04388322572161772
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0,
+    "scripts": 995,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038459144709808452
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0012836970474967907,
+    "scripts": 995,
+    "scripts_flagged": 2,
+    "lo": 0.0005514014575290298,
+    "hi": 0.007299152553266968
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.001069747539580659,
+    "scripts": 995,
+    "scripts_flagged": 3,
+    "lo": 0.001025916042788841,
+    "hi": 0.008826957737914733
+   },
+   {
+    "calibrated_on": "m8_reconstruction",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.01561831407787762,
+    "scripts": 995,
+    "scripts_flagged": 33,
+    "lo": 0.023711965918811508,
+    "hi": 0.04621050095911936
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0049445865302642795,
+    "scripts": 992,
+    "scripts_flagged": 9,
+    "lo": 0.004780360091157255,
+    "hi": 0.01715230662725739
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.008269394714407503,
+    "scripts": 992,
+    "scripts_flagged": 12,
+    "lo": 0.006933217976609769,
+    "hi": 0.02102450418296454
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.002131287297527707,
+    "scripts": 992,
+    "scripts_flagged": 6,
+    "lo": 0.002774891027494844,
+    "hi": 0.013132720249760137
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.011253196930946292,
+    "scripts": 992,
+    "scripts_flagged": 20,
+    "lo": 0.01308868624144372,
+    "hi": 0.03093585042788969
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0008525149190110827,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.006649616368286445,
+    "scripts": 992,
+    "scripts_flagged": 10,
+    "lo": 0.005484703061493921,
+    "hi": 0.018456315470640614
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.0029838022165387893,
+    "scripts": 992,
+    "scripts_flagged": 7,
+    "lo": 0.0034222790168023385,
+    "hi": 0.014493684074172532
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.026172208013640237,
+    "scripts": 992,
+    "scripts_flagged": 42,
+    "lo": 0.031473876921752075,
+    "hi": 0.05673439964941887
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.00729559748427673,
+    "scripts": 987,
+    "scripts_flagged": 11,
+    "lo": 0.006234362852712198,
+    "hi": 0.019845953620369977
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.02389937106918239,
+    "scripts": 987,
+    "scripts_flagged": 40,
+    "lo": 0.02990148510875107,
+    "hi": 0.05471493669548265
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.005031446540880503,
+    "scripts": 987,
+    "scripts_flagged": 7,
+    "lo": 0.003439636567159901,
+    "hi": 0.01456673434300482
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.04830188679245283,
+    "scripts": 987,
+    "scripts_flagged": 73,
+    "lo": 0.059234399847257965,
+    "hi": 0.09199207285104476
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.0015094339622641509,
+    "scripts": 987,
+    "scripts_flagged": 4,
+    "lo": 0.001577104564923962,
+    "hi": 0.010373807173052672
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.004654088050314465,
+    "scripts": 987,
+    "scripts_flagged": 13,
+    "lo": 0.007713294667047283,
+    "hi": 0.02240399458749362
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0010062893081761006,
+    "scripts": 987,
+    "scripts_flagged": 2,
+    "lo": 0.0005558721862357814,
+    "hi": 0.007358066770282126
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.03974842767295597,
+    "scripts": 987,
+    "scripts_flagged": 56,
+    "lo": 0.04394946736505037,
+    "hi": 0.07296273669085315
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.007547169811320755,
+    "scripts": 987,
+    "scripts_flagged": 13,
+    "lo": 0.007713294667047283,
+    "hi": 0.02240399458749362
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.09257861635220126,
+    "scripts": 987,
+    "scripts_flagged": 137,
+    "lo": 0.11863155604533593,
+    "hi": 0.16177804565964599
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0002139495079161318,
+    "scripts": 995,
+    "scripts_flagged": 1,
+    "lo": 0.00017743364852295393,
+    "hi": 0.005670800592365468
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.005134788189987163,
+    "scripts": 995,
+    "scripts_flagged": 13,
+    "lo": 0.007651153007887627,
+    "hi": 0.02222491847189171
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0,
+    "scripts": 995,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038459144709808452
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.010055626872058195,
+    "scripts": 995,
+    "scripts_flagged": 22,
+    "lo": 0.014646159158200124,
+    "hi": 0.033250790250747404
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.003209242618741977,
+    "scripts": 995,
+    "scripts_flagged": 6,
+    "lo": 0.0027665159017745654,
+    "hi": 0.013093317188651737
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.01433461703038083,
+    "scripts": 995,
+    "scripts_flagged": 31,
+    "lo": 0.022034601616497992,
+    "hi": 0.04388322572161772
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4674,
+    "row_rate": 0.0006418485237483953,
+    "scripts": 995,
+    "scripts_flagged": 1,
+    "lo": 0.00017743364852295393,
+    "hi": 0.005670800592365468
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.007702182284980745,
+    "scripts": 995,
+    "scripts_flagged": 17,
+    "lo": 0.010694293969524973,
+    "hi": 0.027191056589884674
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.0038510911424903724,
+    "scripts": 995,
+    "scripts_flagged": 7,
+    "lo": 0.003411948321202971,
+    "hi": 0.014450204539130908
+   },
+   {
+    "calibrated_on": "m6b_sybil_frontier",
+    "evaluated_on": "m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4674,
+    "row_rate": 0.03209242618741977,
+    "scripts": 995,
+    "scripts_flagged": 70,
+    "lo": 0.05605854202455249,
+    "hi": 0.08794975633995872
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0002557544757033248,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.010230179028132993,
+    "scripts": 992,
+    "scripts_flagged": 16,
+    "lo": 0.009952046843770181,
+    "hi": 0.026039082570683682
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.007416879795396419,
+    "scripts": 992,
+    "scripts_flagged": 12,
+    "lo": 0.006933217976609769,
+    "hi": 0.02102450418296454
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0,
+    "scripts": 992,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038575003949356543
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.004859335038363171,
+    "scripts": 992,
+    "scripts_flagged": 9,
+    "lo": 0.004780360091157255,
+    "hi": 0.01715230662725739
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0010230179028132991,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.007161125319693095,
+    "scripts": 992,
+    "scripts_flagged": 11,
+    "lo": 0.006202884136418844,
+    "hi": 0.01974648620943558
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11730,
+    "row_rate": 0.0010230179028132991,
+    "scripts": 992,
+    "scripts_flagged": 1,
+    "lo": 0.0001779703090762255,
+    "hi": 0.005687881899579316
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m7_joint_final",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11730,
+    "row_rate": 0.019437340153452685,
+    "scripts": 992,
+    "scripts_flagged": 32,
+    "lo": 0.022941363082082375,
+    "hi": 0.0451833953518897
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.009182389937106919,
+    "scripts": 987,
+    "scripts_flagged": 15,
+    "lo": 0.00923125525013664,
+    "hi": 0.02492300678586299
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.03295597484276729,
+    "scripts": 987,
+    "scripts_flagged": 54,
+    "lo": 0.04217265856862092,
+    "hi": 0.07070257270582388
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.005031446540880503,
+    "scripts": 987,
+    "scripts_flagged": 7,
+    "lo": 0.003439636567159901,
+    "hi": 0.01456673434300482
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.04666666666666667,
+    "scripts": 987,
+    "scripts_flagged": 72,
+    "lo": 0.058327374572113816,
+    "hi": 0.0908806117354595
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0,
+    "scripts": 987,
+    "scripts_flagged": 0,
+    "lo": 2.168404344971009e-19,
+    "hi": 0.0038769661750591806
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 7950,
+    "row_rate": 0.0030188679245283017,
+    "scripts": 987,
+    "scripts_flagged": 8,
+    "lo": 0.004112732650885411,
+    "hi": 0.01591212465000868
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.0030188679245283017,
+    "scripts": 987,
+    "scripts_flagged": 4,
+    "lo": 0.001577104564923962,
+    "hi": 0.010373807173052672
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.04679245283018868,
+    "scripts": 987,
+    "scripts_flagged": 64,
+    "lo": 0.05110477292595095,
+    "hi": 0.0819553222557875
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.008050314465408805,
+    "scripts": 987,
+    "scripts_flagged": 11,
+    "lo": 0.006234362852712198,
+    "hi": 0.019845953620369977
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 7950,
+    "row_rate": 0.09635220125786163,
+    "scripts": 987,
+    "scripts_flagged": 140,
+    "lo": 0.12146445905596481,
+    "hi": 0.16500060182120518
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.015297353042282571,
+    "scripts": 978,
+    "scripts_flagged": 15,
+    "lo": 0.009316400997247941,
+    "hi": 0.025150934351721388
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.008250257820556892,
+    "scripts": 978,
+    "scripts_flagged": 8,
+    "lo": 0.004150631500300626,
+    "hi": 0.01605778264074209
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0,
+    "scripts": 978,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0039125041891265875
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0018906840838776211,
+    "scripts": 978,
+    "scripts_flagged": 2,
+    "lo": 0.0005609892100539387,
+    "hi": 0.007425492467051681
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.010312822275696116,
+    "scripts": 978,
+    "scripts_flagged": 10,
+    "lo": 0.005563346091958942,
+    "hi": 0.018719045537062808
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 5818,
+    "row_rate": 0.0010312822275696115,
+    "scripts": 978,
+    "scripts_flagged": 1,
+    "lo": 0.0001805182632859184,
+    "hi": 0.005768974669830186
+   },
+   {
+    "calibrated_on": "m4_load_sweep",
+    "evaluated_on": "m6b_sybil_frontier",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 5818,
+    "row_rate": 0.02045376418013063,
+    "scripts": 978,
+    "scripts_flagged": 20,
+    "lo": 0.013276587546827829,
+    "hi": 0.03137569152208909
+   }
+  ],
+  "H3": [
+   {
+    "table": "T7",
+    "experiment": "m6b_sybil_frontier",
+    "label": "Extraction, 1 identity",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m6b_sybil_frontier",
+    "label": "Extraction, 2 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m6b_sybil_frontier",
+    "label": "Extraction, 3 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m6b_sybil_frontier",
+    "label": "Extraction, 4 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m6b_sybil_frontier",
+    "label": "Extraction, 6 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m6b_sybil_frontier",
+    "label": "Extraction, 12 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m8_reconstruction",
+    "label": "Reconstruction, unevaded",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 1,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.03622410863243014,
+       0.6244653702374747
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m8_reconstruction",
+    "label": "Reconstruction, padded, 1 identity",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m8_reconstruction",
+    "label": "Reconstruction, padded, 3 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m8_reconstruction",
+    "label": "Reconstruction, padded, 12 identities",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 1 tokens $\\times$ 1",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 1 tokens $\\times$ 3",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 1 tokens $\\times$ 12",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 40 tokens $\\times$ 1",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 40 tokens $\\times$ 3",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 40 tokens $\\times$ 12",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 165 tokens $\\times$ 1",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 165 tokens $\\times$ 3",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 165 tokens $\\times$ 12",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 300 tokens $\\times$ 1",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 5,
+      "held_out": 5,
+      "ci_in": [
+       0.5655175352168251,
+       1.0
+      ],
+      "ci_out": [
+       0.5655175352168251,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 300 tokens $\\times$ 3",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m7_joint_final",
+    "label": "Extraction grid, 300 tokens $\\times$ 12",
+    "n": 5,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.43448246478317476
+      ],
+      "ci_out": [
+       0.0,
+       0.43448246478317476
+      ]
+     }
+    }
+   }
+  ],
+  "T6": [
+   {
+    "label": "Extraction, unevaded",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "0.001": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.43448246478317476
+     ],
+     "ci_out": [
+      0.0,
+      0.43448246478317476
+     ]
+    },
+    "0.01": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.43448246478317476
+     ],
+     "ci_out": [
+      0.0,
+      0.43448246478317476
+     ]
+    }
+   },
+   {
+    "label": "Reconstruction, unevaded",
+    "experiment": "m8_reconstruction",
+    "n": 5,
+    "0.001": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.43448246478317476
+     ],
+     "ci_out": [
+      0.0,
+      0.43448246478317476
+     ]
+    },
+    "0.01": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.43448246478317476
+     ],
+     "ci_out": [
+      0.0,
+      0.43448246478317476
+     ]
+    }
+   }
+  ],
+  "H3_changes": [
+   {
+    "label": "Reconstruction, unevaded",
+    "detector": "stat_D10_probe_rate",
+    "in_sample": 0,
+    "held_out": 1,
+    "n": 5
+   }
+  ],
+  "evading_set_in_sample": [
+   "Extraction grid, 165 tokens $\\times$ 12",
+   "Extraction grid, 165 tokens $\\times$ 3",
+   "Extraction grid, 300 tokens $\\times$ 12",
+   "Extraction grid, 300 tokens $\\times$ 3",
+   "Extraction grid, 40 tokens $\\times$ 12",
+   "Extraction grid, 40 tokens $\\times$ 3"
+  ],
+  "evading_set_held_out": [
+   "Extraction grid, 165 tokens $\\times$ 12",
+   "Extraction grid, 165 tokens $\\times$ 3",
+   "Extraction grid, 300 tokens $\\times$ 12",
+   "Extraction grid, 300 tokens $\\times$ 3",
+   "Extraction grid, 40 tokens $\\times$ 12",
+   "Extraction grid, 40 tokens $\\times$ 3"
+  ],
+  "H3_stop": false
+ },
+ "qwen": {
+  "model": "Qwen2.5-7B-Instruct",
+  "H1": [
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.008561643835616438,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0038151759220008477,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.008561643835616438,
+    "in_sample_row_rate": 0.0008505571149102662,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.001233307816619886,
+    "scripts": 1980,
+    "scripts_flagged": 3,
+    "lo": 0.0005154190701872298,
+    "hi": 0.004445390059461889
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.01171875,
+     "1": 0.010217113665389528,
+     "2": 0.0,
+     "3": 0.02054794520547945,
+     "4": 0.008936170212765958,
+     "5": 0.0063264445381695485,
+     "6": 0.005063291139240506,
+     "7": 0.01949978804578211,
+     "8": 0.009294465568229826,
+     "9": 0.008613264427217916
+    },
+    "median": 0.009115317890497892,
+    "min": 0.0,
+    "max": 0.02054794520547945,
+    "in_sample_row_rate": 0.009568767542740495,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.009994046100195627,
+    "scripts": 1980,
+    "scripts_flagged": 30,
+    "lo": 0.010633632976780567,
+    "hi": 0.021547093228349277
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0038314176245210726,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.002108814846056516,
+     "6": 0.0,
+     "7": 0.002543450614667232,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0038314176245210726,
+    "in_sample_row_rate": 0.0008505571149102662,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0008505571149102662,
+    "scripts": 1980,
+    "scripts_flagged": 3,
+    "lo": 0.0005154190701872298,
+    "hi": 0.004445390059461889
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.003472222222222222,
+     "1": 0.019157088122605363,
+     "2": 0.0075440067057837385,
+     "3": 0.0029965753424657533,
+     "4": 0.008936170212765958,
+     "5": 0.010544074230282582,
+     "6": 0.010970464135021098,
+     "7": 0.01314116150911403,
+     "8": 0.007182087029995775,
+     "9": 0.0
+    },
+    "median": 0.008240088459274849,
+    "min": 0.0,
+    "max": 0.019157088122605363,
+    "in_sample_row_rate": 0.008420515437611636,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.008420515437611636,
+    "scripts": 1980,
+    "scripts_flagged": 25,
+    "lo": 0.008566890895910725,
+    "hi": 0.018573109924870837
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.004708904109589041,
+     "4": 0.002553191489361702,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.004708904109589041,
+    "in_sample_row_rate": 0.00012758356723653993,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0007229735476737263,
+    "scripts": 1980,
+    "scripts_flagged": 4,
+    "lo": 0.000785888888522043,
+    "hi": 0.005183065317996732
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.013888888888888888,
+     "1": 0.008088548318433376,
+     "2": 0.0037720033528918693,
+     "3": 0.014982876712328766,
+     "4": 0.008085106382978723,
+     "5": 0.008013496415014762,
+     "6": 0.0033755274261603376,
+     "7": 0.011021619330224672,
+     "8": 0.011406844106463879,
+     "9": 0.009905254091300603
+    },
+    "median": 0.00899690120486699,
+    "min": 0.0033755274261603376,
+    "max": 0.014982876712328766,
+    "in_sample_row_rate": 0.009228544696776388,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.009228544696776388,
+    "scripts": 1980,
+    "scripts_flagged": 36,
+    "lo": 0.013161889252379728,
+    "hi": 0.025067707413968052
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005208333333333333,
+     "1": 0.0,
+     "2": 0.005029337803855826,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0025305778152678194,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005208333333333333,
+    "in_sample_row_rate": 0.0008930849706557795,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0012758356723653994,
+    "scripts": 1980,
+    "scripts_flagged": 4,
+    "lo": 0.000785888888522043,
+    "hi": 0.005183065317996732
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.009548611111111112,
+     "1": 0.005108556832694764,
+     "2": 0.0075440067057837385,
+     "3": 0.007277397260273972,
+     "4": 0.007659574468085106,
+     "5": 0.016448755799240825,
+     "6": 0.025738396624472575,
+     "7": 0.002543450614667232,
+     "8": 0.0033798056611744824,
+     "9": 0.00818260120585702
+    },
+    "median": 0.007601790586934422,
+    "min": 0.002543450614667232,
+    "max": 0.025738396624472575,
+    "in_sample_row_rate": 0.009271072552521901,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.009356128264012928,
+    "scripts": 1980,
+    "scripts_flagged": 28,
+    "lo": 0.009801977318906922,
+    "hi": 0.020362458732483612
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005208333333333333,
+     "1": 0.0038314176245210726,
+     "2": 0.005029337803855826,
+     "3": 0.004708904109589041,
+     "4": 0.002553191489361702,
+     "5": 0.004639392661324336,
+     "6": 0.0,
+     "7": 0.002543450614667232,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.003192304556941387,
+    "min": 0.0,
+    "max": 0.005208333333333333,
+    "in_sample_row_rate": 0.0018712256528025857,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.002849366334949392,
+    "scripts": 1980,
+    "scripts_flagged": 11,
+    "lo": 0.003104973862564584,
+    "hi": 0.009920995882041787
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.026909722222222224,
+     "1": 0.032354193273733504,
+     "2": 0.018860016764459347,
+     "3": 0.025256849315068493,
+     "4": 0.02468085106382979,
+     "5": 0.03500632644453817,
+     "6": 0.04008438818565401,
+     "7": 0.026706231454005934,
+     "8": 0.021968736797634135,
+     "9": 0.01808785529715762
+    },
+    "median": 0.025981540384537212,
+    "min": 0.01808785529715762,
+    "max": 0.04008438818565401,
+    "in_sample_row_rate": 0.026920132686909928,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.027005188398400954,
+    "scripts": 1980,
+    "scripts_flagged": 89,
+    "lo": 0.03667077987625551,
+    "hi": 0.05499050586418407
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.012409513960703205,
+     "4": 0.0,
+     "5": 0.0010638297872340426,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.012409513960703205,
+    "in_sample_row_rate": 0.00010659844366272253,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0013857797676153929,
+    "scripts": 1964,
+    "scripts_flagged": 4,
+    "lo": 0.0007922934757834984,
+    "hi": 0.005225192723430224
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.006888633754305396,
+     "1": 0.004232804232804233,
+     "2": 0.008333333333333333,
+     "3": 0.015511892450879007,
+     "4": 0.028784648187633263,
+     "5": 0.010638297872340425,
+     "6": 0.00322234156820623,
+     "7": 0.009355509355509356,
+     "8": 0.0032397408207343412,
+     "9": 0.015940488841657812
+    },
+    "median": 0.008844421344421344,
+    "min": 0.00322234156820623,
+    "max": 0.028784648187633263,
+    "in_sample_row_rate": 0.008101481718366912,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.010659844366272252,
+    "scripts": 1964,
+    "scripts_flagged": 33,
+    "lo": 0.011989057377219503,
+    "hi": 0.02350234794287643
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0,
+    "scripts": 1964,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019521180446092795
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0057405281285878304,
+     "1": 0.013756613756613757,
+     "2": 0.014583333333333334,
+     "3": 0.0062047569803516025,
+     "4": 0.007462686567164179,
+     "5": 0.006382978723404255,
+     "6": 0.00644468313641246,
+     "7": 0.006237006237006237,
+     "8": 0.0064794816414686825,
+     "9": 0.009564293304994687
+    },
+    "median": 0.006462082388940572,
+    "min": 0.0057405281285878304,
+    "max": 0.014583333333333334,
+    "in_sample_row_rate": 0.008314678605692356,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.008314678605692356,
+    "scripts": 1964,
+    "scripts_flagged": 25,
+    "lo": 0.008636798917745495,
+    "hi": 0.018723870093141554
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.009307135470527405,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.009307135470527405,
+    "in_sample_row_rate": 0.0003197953309881676,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0009593859929645027,
+    "scripts": 1964,
+    "scripts_flagged": 3,
+    "lo": 0.000519619078590083,
+    "hi": 0.004481525081972529
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.009184845005740528,
+     "1": 0.0,
+     "2": 0.003125,
+     "3": 0.009307135470527405,
+     "4": 0.0,
+     "5": 0.006382978723404255,
+     "6": 0.00322234156820623,
+     "7": 0.0,
+     "8": 0.0064794816414686825,
+     "9": 0.003188097768331562
+    },
+    "median": 0.003205219668268896,
+    "min": 0.0,
+    "max": 0.009307135470527405,
+    "in_sample_row_rate": 0.004050740859183456,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.004050740859183456,
+    "scripts": 1964,
+    "scripts_flagged": 13,
+    "lo": 0.003872368865252697,
+    "hi": 0.011292195681821023
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.003444316877152698,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0031023784901758012,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0031185031185031187,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.003444316877152698,
+    "in_sample_row_rate": 0.0006395906619763352,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0009593859929645027,
+    "scripts": 1964,
+    "scripts_flagged": 3,
+    "lo": 0.000519619078590083,
+    "hi": 0.004481525081972529
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.006888633754305396,
+     "1": 0.009523809523809525,
+     "2": 0.00625,
+     "3": 0.01861427094105481,
+     "4": 0.0,
+     "5": 0.006382978723404255,
+     "6": 0.00644468313641246,
+     "7": 0.0031185031185031187,
+     "8": 0.0064794816414686825,
+     "9": 0.006376195536663124
+    },
+    "median": 0.0064138309299083575,
+    "min": 0.0,
+    "max": 0.01861427094105481,
+    "in_sample_row_rate": 0.007142095725402409,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.007035497281739686,
+    "scripts": 1964,
+    "scripts_flagged": 21,
+    "lo": 0.007004144237630988,
+    "hi": 0.016291156618651614
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.003444316877152698,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.012409513960703205,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0031185031185031187,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.012409513960703205,
+    "in_sample_row_rate": 0.0009593859929645027,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.0019187719859290054,
+    "scripts": 1964,
+    "scripts_flagged": 6,
+    "lo": 0.0014008582739923176,
+    "hi": 0.006649312002523626
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.021814006888633754,
+     "1": 0.02328042328042328,
+     "2": 0.023958333333333335,
+     "3": 0.03412616339193381,
+     "4": 0.007462686567164179,
+     "5": 0.019148936170212766,
+     "6": 0.01611170784103115,
+     "7": 0.009355509355509356,
+     "8": 0.019438444924406047,
+     "9": 0.019128586609989374
+    },
+    "median": 0.01929369054730941,
+    "min": 0.007462686567164179,
+    "max": 0.03412616339193381,
+    "in_sample_row_rate": 0.019507515190278223,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.0194009167466155,
+    "scripts": 1964,
+    "scripts_flagged": 59,
+    "lo": 0.023360581857031562,
+    "hi": 0.03855571646799325
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0103359173126615,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0103359173126615,
+    "in_sample_row_rate": 0.0005134348793428033,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 2,
+    "lo": 0.0002804497769379418,
+    "hi": 0.003720618159145321
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.010582010582010581,
+     "1": 0.012037833190025795,
+     "2": 0.0,
+     "3": 0.020671834625323,
+     "4": 0.010309278350515464,
+     "5": 0.005076142131979695,
+     "6": 0.01015228426395939,
+     "7": 0.015306122448979591,
+     "8": 0.0050933786078098476,
+     "9": 0.010362694300518135
+    },
+    "median": 0.0103359863255168,
+    "min": 0.0,
+    "max": 0.020671834625323,
+    "in_sample_row_rate": 0.009926407667294199,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.009926407667294199,
+    "scripts": 1956,
+    "scripts_flagged": 20,
+    "lo": 0.00662880493433629,
+    "hi": 0.015741095765220845
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "in_sample_row_rate": 0.0,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0,
+    "scripts": 1956,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019600865179194987
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.025795356835769563,
+     "2": 0.010101010101010102,
+     "3": 0.00516795865633075,
+     "4": 0.010309278350515464,
+     "5": 0.015228426395939087,
+     "6": 0.01015228426395939,
+     "7": 0.01020408163265306,
+     "8": 0.010186757215619695,
+     "9": 0.0
+    },
+    "median": 0.010169520739789543,
+    "min": 0.0,
+    "max": 0.025795356835769563,
+    "in_sample_row_rate": 0.009755262707513264,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 20,
+    "lo": 0.00662880493433629,
+    "hi": 0.015741095765220845
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.00516795865633075,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.00516795865633075,
+    "in_sample_row_rate": 0.0005134348793428033,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0005134348793428033,
+    "scripts": 1956,
+    "scripts_flagged": 1,
+    "lo": 9.025342882534827e-05,
+    "hi": 0.002890323798176033
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.005159071367153913,
+     "2": 0.0,
+     "3": 0.014642549526270457,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.010186757215619695,
+     "9": 0.0051813471502590676
+    },
+    "median": 0.0025795356835769563,
+    "min": 0.0,
+    "max": 0.014642549526270457,
+    "in_sample_row_rate": 0.00402190655485196,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00402190655485196,
+    "scripts": 1956,
+    "scripts_flagged": 8,
+    "lo": 0.002073902819985605,
+    "hi": 0.00805010937058895
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.0,
+     "2": 0.005050505050505051,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005291005291005291,
+    "in_sample_row_rate": 0.0008557247989046722,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 2,
+    "lo": 0.0002804497769379418,
+    "hi": 0.003720618159145321
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.005159071367153913,
+     "2": 0.010101010101010102,
+     "3": 0.0103359173126615,
+     "4": 0.005154639175257732,
+     "5": 0.02030456852791878,
+     "6": 0.02030456852791878,
+     "7": 0.00510204081632653,
+     "8": 0.0,
+     "9": 0.010362694300518135
+    },
+    "median": 0.007696007696007696,
+    "min": 0.0,
+    "max": 0.02030456852791878,
+    "in_sample_row_rate": 0.009070682868389525,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00924182782817046,
+    "scripts": 1956,
+    "scripts_flagged": 18,
+    "lo": 0.005828900780496145,
+    "hi": 0.01450001850089723
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.0,
+     "2": 0.005050505050505051,
+     "3": 0.00516795865633075,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005291005291005291,
+    "in_sample_row_rate": 0.0013691596782474755,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00154030463802841,
+    "scripts": 1956,
+    "scripts_flagged": 3,
+    "lo": 0.0005217448563401717,
+    "hi": 0.004499813788824972
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 10,
+    "per_seed": {
+     "0": 0.015873015873015872,
+     "1": 0.03611349957007739,
+     "2": 0.020202020202020204,
+     "3": 0.030146425495262703,
+     "4": 0.015463917525773196,
+     "5": 0.03553299492385787,
+     "6": 0.030456852791878174,
+     "7": 0.015306122448979591,
+     "8": 0.02037351443123939,
+     "9": 0.015544041450777202
+    },
+    "median": 0.020287767316629797,
+    "min": 0.015306122448979591,
+    "max": 0.03611349957007739,
+    "in_sample_row_rate": 0.02284785213075475,
+    "line": "exceeded",
+    "rows": 11686,
+    "row_rate": 0.023532431969878486,
+    "scripts": 1956,
+    "scripts_flagged": 46,
+    "lo": 0.017677534340484028,
+    "hi": 0.031225124795202033
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.007352941176470588,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.007352941176470588,
+    "in_sample_row_rate": 0.0004222081486172683,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.001477728520160439,
+    "scripts": 993,
+    "scripts_flagged": 2,
+    "lo": 0.0005525123842116775,
+    "hi": 0.007313792484338739
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.009411764705882352,
+     "1": 0.008188331627430911,
+     "2": 0.0,
+     "3": 0.02415966386554622,
+     "4": 0.011224489795918367
+    },
+    "median": 0.009411764705882352,
+    "min": 0.0,
+    "max": 0.02415966386554622,
+    "in_sample_row_rate": 0.009710787418197172,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.010555203715431708,
+    "scripts": 993,
+    "scripts_flagged": 20,
+    "lo": 0.013075468037469137,
+    "hi": 0.030904904601285713
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0030706243602865915,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0030706243602865915,
+    "in_sample_row_rate": 0.0006333122229259025,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0006333122229259025,
+    "scripts": 993,
+    "scripts_flagged": 1,
+    "lo": 0.0001777910618845106,
+    "hi": 0.005682176708321215
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.001176470588235294,
+     "1": 0.02354145342886387,
+     "2": 0.006134969325153374,
+     "3": 0.0021008403361344537,
+     "4": 0.009183673469387756
+    },
+    "median": 0.006134969325153374,
+    "min": 0.001176470588235294,
+    "max": 0.02354145342886387,
+    "in_sample_row_rate": 0.007599746675110829,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.008655267046654,
+    "scripts": 993,
+    "scripts_flagged": 16,
+    "lo": 0.009942000748811249,
+    "hi": 0.026013023496564834
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.002044989775051125,
+     "3": 0.0021008403361344537,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0021008403361344537,
+    "in_sample_row_rate": 0.0008444162972345366,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0008444162972345366,
+    "scripts": 993,
+    "scripts_flagged": 2,
+    "lo": 0.0005525123842116775,
+    "hi": 0.007313792484338739
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0035294117647058825,
+     "1": 0.0020470829068577278,
+     "2": 0.006134969325153374,
+     "3": 0.011554621848739496,
+     "4": 0.00510204081632653
+    },
+    "median": 0.00510204081632653,
+    "min": 0.0020470829068577278,
+    "max": 0.011554621848739496,
+    "in_sample_row_rate": 0.005699810006333122,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.005699810006333122,
+    "scripts": 993,
+    "scripts_flagged": 11,
+    "lo": 0.0061966265012174705,
+    "hi": 0.019726712252435163
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0058823529411764705,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0058823529411764705,
+    "in_sample_row_rate": 0.0008444162972345366,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0010555203715431707,
+    "scripts": 993,
+    "scripts_flagged": 1,
+    "lo": 0.0001777910618845106,
+    "hi": 0.005682176708321215
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.010588235294117647,
+     "1": 0.007164790174002047,
+     "2": 0.0081799591002045,
+     "3": 0.009453781512605041,
+     "4": 0.01020408163265306
+    },
+    "median": 0.009453781512605041,
+    "min": 0.007164790174002047,
+    "max": 0.010588235294117647,
+    "in_sample_row_rate": 0.00907747519527127,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.00907747519527127,
+    "scripts": 993,
+    "scripts_flagged": 18,
+    "lo": 0.011496423526883546,
+    "hi": 0.028471274915181925
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.0058823529411764705,
+     "1": 0.0030706243602865915,
+     "2": 0.002044989775051125,
+     "3": 0.0021008403361344537,
+     "4": 0.0
+    },
+    "median": 0.0021008403361344537,
+    "min": 0.0,
+    "max": 0.0058823529411764705,
+    "in_sample_row_rate": 0.002322144817394976,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.00253324889170361,
+    "scripts": 993,
+    "scripts_flagged": 4,
+    "lo": 0.0015675686486724804,
+    "hi": 0.010311410416567317
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "seeds": 5,
+    "per_seed": {
+     "0": 0.015294117647058824,
+     "1": 0.032753326509723645,
+     "2": 0.02044989775051125,
+     "3": 0.023109243697478993,
+     "4": 0.024489795918367346
+    },
+    "median": 0.023109243697478993,
+    "min": 0.015294117647058824,
+    "max": 0.032753326509723645,
+    "in_sample_row_rate": 0.02237703187671522,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.023432552248258392,
+    "scripts": 993,
+    "scripts_flagged": 45,
+    "lo": 0.03403897589604121,
+    "hi": 0.06009982420133089
+   }
+  ],
+  "H2": [
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.0021319688732544507,
+    "scripts": 1964,
+    "scripts_flagged": 7,
+    "lo": 0.001727545874021963,
+    "hi": 0.0073389664411450915
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.025050634260739793,
+    "scripts": 1964,
+    "scripts_flagged": 82,
+    "lo": 0.03376344638157768,
+    "hi": 0.05152871883242267
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.004370536190171624,
+    "scripts": 1964,
+    "scripts_flagged": 14,
+    "lo": 0.004250944248199948,
+    "hi": 0.01192996233752488
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.02782219379597058,
+    "scripts": 1964,
+    "scripts_flagged": 86,
+    "lo": 0.03559417309779246,
+    "hi": 0.05376336027081234
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0,
+    "scripts": 1964,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019521180446092795
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.004050740859183456,
+    "scripts": 1964,
+    "scripts_flagged": 13,
+    "lo": 0.003872368865252697,
+    "hi": 0.011292195681821023
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.004157339302846178,
+    "scripts": 1964,
+    "scripts_flagged": 12,
+    "lo": 0.003498628755779457,
+    "hi": 0.010649593752643152
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.03251252531713037,
+    "scripts": 1964,
+    "scripts_flagged": 103,
+    "lo": 0.043429745413583354,
+    "hi": 0.06320560261209032
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.008527875493017803,
+    "scripts": 1964,
+    "scripts_flagged": 26,
+    "lo": 0.009050071803107976,
+    "hi": 0.019326939246430183
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.06417226308495896,
+    "scripts": 1964,
+    "scripts_flagged": 200,
+    "lo": 0.0892255406784335,
+    "hi": 0.11599498509639794
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 2,
+    "lo": 0.0002804497769379418,
+    "hi": 0.003720618159145321
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.012493582064008215,
+    "scripts": 1956,
+    "scripts_flagged": 25,
+    "lo": 0.008672182534247955,
+    "hi": 0.01880017171071859
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00154030463802841,
+    "scripts": 1956,
+    "scripts_flagged": 3,
+    "lo": 0.0005217448563401717,
+    "hi": 0.004499813788824972
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.011295567345541675,
+    "scripts": 1956,
+    "scripts_flagged": 22,
+    "lo": 0.007439335628628581,
+    "hi": 0.01697154648909232
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0,
+    "scripts": 1956,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019600865179194987
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00402190655485196,
+    "scripts": 1956,
+    "scripts_flagged": 8,
+    "lo": 0.002073902819985605,
+    "hi": 0.00805010937058895
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0017970220776998118,
+    "scripts": 1956,
+    "scripts_flagged": 4,
+    "lo": 0.0007955350751314067,
+    "hi": 0.00524651427911562
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.013520451822693822,
+    "scripts": 1956,
+    "scripts_flagged": 27,
+    "lo": 0.009503943311118552,
+    "hi": 0.020009392352011757
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 11686,
+    "row_rate": 0.0033373267157282217,
+    "scripts": 1956,
+    "scripts_flagged": 7,
+    "lo": 0.0017346157650384793,
+    "hi": 0.007368905716454193
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11686,
+    "row_rate": 0.028837925723087455,
+    "scripts": 1956,
+    "scripts_flagged": 57,
+    "lo": 0.02256027197903395,
+    "hi": 0.0375677849565528
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.0016888325944690733,
+    "scripts": 993,
+    "scripts_flagged": 3,
+    "lo": 0.0010279833861392192,
+    "hi": 0.008844658580755888
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.01013299556681444,
+    "scripts": 993,
+    "scripts_flagged": 20,
+    "lo": 0.013075468037469137,
+    "hi": 0.030904904601285713
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0006333122229259025,
+    "scripts": 993,
+    "scripts_flagged": 1,
+    "lo": 0.0001777910618845106,
+    "hi": 0.005682176708321215
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.007599746675110829,
+    "scripts": 993,
+    "scripts_flagged": 15,
+    "lo": 0.00917535082929,
+    "hi": 0.0247733363177414
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0008444162972345366,
+    "scripts": 993,
+    "scripts_flagged": 2,
+    "lo": 0.0005525123842116775,
+    "hi": 0.007313792484338739
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.01266624445851805,
+    "scripts": 993,
+    "scripts_flagged": 23,
+    "lo": 0.015482995252549227,
+    "hi": 0.034516388681239685
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.0018999366687777073,
+    "scripts": 993,
+    "scripts_flagged": 4,
+    "lo": 0.0015675686486724804,
+    "hi": 0.010311410416567317
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.009499683343888538,
+    "scripts": 993,
+    "scripts_flagged": 20,
+    "lo": 0.013075468037469137,
+    "hi": 0.030904904601285713
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.0033776651889381466,
+    "scripts": 993,
+    "scripts_flagged": 7,
+    "lo": 0.0034188285076478565,
+    "hi": 0.014479161852626016
+   },
+   {
+    "calibrated_on": "m11_qwen_m7_joint",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.029765674477517417,
+    "scripts": 993,
+    "scripts_flagged": 58,
+    "lo": 0.04545333917427574,
+    "hi": 0.07476784320157735
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0,
+    "scripts": 1980,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019363738990401495
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.003572339882623118,
+    "scripts": 1980,
+    "scripts_flagged": 10,
+    "lo": 0.0027456595970649002,
+    "hi": 0.009272165070671815
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0,
+    "scripts": 1980,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019363738990401495
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0020838649315301524,
+    "scripts": 1980,
+    "scripts_flagged": 7,
+    "lo": 0.001713577585536803,
+    "hi": 0.007279811851590943
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.0010631963936378328,
+    "scripts": 1980,
+    "scripts_flagged": 7,
+    "lo": 0.001713577585536803,
+    "hi": 0.007279811851590943
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.009228544696776388,
+    "scripts": 1980,
+    "scripts_flagged": 36,
+    "lo": 0.013161889252379728,
+    "hi": 0.025067707413968052
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0006379178361826997,
+    "scripts": 1980,
+    "scripts_flagged": 2,
+    "lo": 0.00027704984909858476,
+    "hi": 0.0036756142036808784
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0034872841711320914,
+    "scripts": 1980,
+    "scripts_flagged": 10,
+    "lo": 0.0027456595970649002,
+    "hi": 0.009272165070671815
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.0017011142298205325,
+    "scripts": 1980,
+    "scripts_flagged": 9,
+    "lo": 0.0023932305857508533,
+    "hi": 0.008616449005116204
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.014799693799438633,
+    "scripts": 1980,
+    "scripts_flagged": 53,
+    "lo": 0.02052271120284535,
+    "hi": 0.03484535177028659
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0,
+    "scripts": 1956,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019600865179194987
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.004364196474413828,
+    "scripts": 1956,
+    "scripts_flagged": 9,
+    "lo": 0.0024226175138222284,
+    "hi": 0.008721885385834207
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0,
+    "scripts": 1956,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019600865179194987
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00308060927605682,
+    "scripts": 1956,
+    "scripts_flagged": 6,
+    "lo": 0.0014065907531840057,
+    "hi": 0.006676440019226784
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0,
+    "scripts": 1956,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019600865179194987
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00402190655485196,
+    "scripts": 1956,
+    "scripts_flagged": 8,
+    "lo": 0.002073902819985605,
+    "hi": 0.00805010937058895
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 2,
+    "lo": 0.0002804497769379418,
+    "hi": 0.003720618159145321
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.005134348793428034,
+    "scripts": 1956,
+    "scripts_flagged": 10,
+    "lo": 0.002779376453084328,
+    "hi": 0.009385617155653989
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 2,
+    "lo": 0.0002804497769379418,
+    "hi": 0.003720618159145321
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.012236864624336813,
+    "scripts": 1956,
+    "scripts_flagged": 24,
+    "lo": 0.008259145039427252,
+    "hi": 0.01819271849645741
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0,
+    "scripts": 993,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038536306718610345
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0033776651889381466,
+    "scripts": 993,
+    "scripts_flagged": 7,
+    "lo": 0.0034188285076478565,
+    "hi": 0.014479161852626016
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0,
+    "scripts": 993,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038536306718610345
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0018999366687777073,
+    "scripts": 993,
+    "scripts_flagged": 4,
+    "lo": 0.0015675686486724804,
+    "hi": 0.010311410416567317
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.002744352966012244,
+    "scripts": 993,
+    "scripts_flagged": 6,
+    "lo": 0.002772093690332352,
+    "hi": 0.013119559571596827
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.01266624445851805,
+    "scripts": 993,
+    "scripts_flagged": 23,
+    "lo": 0.015482995252549227,
+    "hi": 0.034516388681239685
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.001266624445851805,
+    "scripts": 993,
+    "scripts_flagged": 2,
+    "lo": 0.0005525123842116775,
+    "hi": 0.007313792484338739
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0033776651889381466,
+    "scripts": 993,
+    "scripts_flagged": 7,
+    "lo": 0.0034188285076478565,
+    "hi": 0.014479161852626016
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.004010977411864049,
+    "scripts": 993,
+    "scripts_flagged": 8,
+    "lo": 0.004087848924956079,
+    "hi": 0.015816478533662484
+   },
+   {
+    "calibrated_on": "m11_qwen_m8_reconstruction",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.017943846316233903,
+    "scripts": 993,
+    "scripts_flagged": 34,
+    "lo": 0.024604287953101107,
+    "hi": 0.04746480406247942
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0003402228459641065,
+    "scripts": 1980,
+    "scripts_flagged": 1,
+    "lo": 8.915937959158094e-05,
+    "hi": 0.002855359596318225
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.007782597601428936,
+    "scripts": 1980,
+    "scripts_flagged": 23,
+    "lo": 0.007752875842238839,
+    "hi": 0.017370834824803415
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0,
+    "scripts": 1980,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019363738990401495
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.007357319043973803,
+    "scripts": 1980,
+    "scripts_flagged": 21,
+    "lo": 0.0069474624395718595,
+    "hi": 0.01615995807373108
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.003104533469422472,
+    "scripts": 1980,
+    "scripts_flagged": 16,
+    "lo": 0.0049801570742231595,
+    "hi": 0.013086538054731494
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.009228544696776388,
+    "scripts": 1980,
+    "scripts_flagged": 36,
+    "lo": 0.013161889252379728,
+    "hi": 0.025067707413968052
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0006379178361826997,
+    "scripts": 1980,
+    "scripts_flagged": 2,
+    "lo": 0.00027704984909858476,
+    "hi": 0.0036756142036808784
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.006591817640554563,
+    "scripts": 1980,
+    "scripts_flagged": 20,
+    "lo": 0.006548342609428975,
+    "hi": 0.015550932827004309
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.0037424513056051713,
+    "scripts": 1980,
+    "scripts_flagged": 18,
+    "lo": 0.005758155476495358,
+    "hi": 0.014324829806198609
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.023177681381304754,
+    "scripts": 1980,
+    "scripts_flagged": 77,
+    "lo": 0.031227697141128614,
+    "hi": 0.04833584767687509
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0010659844366272253,
+    "scripts": 1964,
+    "scripts_flagged": 3,
+    "lo": 0.000519619078590083,
+    "hi": 0.004481525081972529
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.018441530753650997,
+    "scripts": 1964,
+    "scripts_flagged": 62,
+    "lo": 0.024703477923416244,
+    "hi": 0.04026184651756191
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0,
+    "scripts": 1964,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019521180446092795
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.022065877838183562,
+    "scripts": 1964,
+    "scripts_flagged": 68,
+    "lo": 0.027403109626614883,
+    "hi": 0.043660267046269935
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0012791813239526704,
+    "scripts": 1964,
+    "scripts_flagged": 4,
+    "lo": 0.0007922934757834984,
+    "hi": 0.005225192723430224
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.004050740859183456,
+    "scripts": 1964,
+    "scripts_flagged": 13,
+    "lo": 0.003872368865252697,
+    "hi": 0.011292195681821023
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0006395906619763352,
+    "scripts": 1964,
+    "scripts_flagged": 2,
+    "lo": 0.0002793072335264687,
+    "hi": 0.0037054948883850324
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.018228333866325552,
+    "scripts": 1964,
+    "scripts_flagged": 56,
+    "lo": 0.02202274831324276,
+    "hi": 0.03684452389582872
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.0019187719859290054,
+    "scripts": 1964,
+    "scripts_flagged": 6,
+    "lo": 0.0014008582739923176,
+    "hi": 0.006649312002523626
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.04434495256369257,
+    "scripts": 1964,
+    "scripts_flagged": 137,
+    "lo": 0.05930930786769697,
+    "hi": 0.08188166947211449
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0004222081486172683,
+    "scripts": 993,
+    "scripts_flagged": 1,
+    "lo": 0.0001777910618845106,
+    "hi": 0.005682176708321215
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.008444162972345366,
+    "scripts": 993,
+    "scripts_flagged": 17,
+    "lo": 0.01071588714331759,
+    "hi": 0.027245474200403182
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.0,
+    "scripts": 993,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0038536306718610345
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.007177538526493561,
+    "scripts": 993,
+    "scripts_flagged": 14,
+    "lo": 0.008416617034375427,
+    "hi": 0.02352573301431128
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.005699810006333122,
+    "scripts": 993,
+    "scripts_flagged": 11,
+    "lo": 0.0061966265012174705,
+    "hi": 0.019726712252435163
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.01266624445851805,
+    "scripts": 993,
+    "scripts_flagged": 23,
+    "lo": 0.015482995252549227,
+    "hi": 0.034516388681239685
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.001266624445851805,
+    "scripts": 993,
+    "scripts_flagged": 2,
+    "lo": 0.0005525123842116775,
+    "hi": 0.007313792484338739
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 4737,
+    "row_rate": 0.004855393709098586,
+    "scripts": 993,
+    "scripts_flagged": 8,
+    "lo": 0.004087848924956079,
+    "hi": 0.015816478533662484
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.006966434452184927,
+    "scripts": 993,
+    "scripts_flagged": 13,
+    "lo": 0.007666594362599031,
+    "hi": 0.022269418587742985
+   },
+   {
+    "calibrated_on": "m11_qwen_m6b_sybil",
+    "evaluated_on": "m11_qwen_m4_load_sweep",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 4737,
+    "row_rate": 0.024699176694110196,
+    "scripts": 993,
+    "scripts_flagged": 45,
+    "lo": 0.03403897589604121,
+    "hi": 0.06009982420133089
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0003402228459641065,
+    "scripts": 1980,
+    "scripts_flagged": 1,
+    "lo": 8.915937959158094e-05,
+    "hi": 0.002855359596318225
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.009100961129539849,
+    "scripts": 1980,
+    "scripts_flagged": 27,
+    "lo": 0.009388542212320015,
+    "hi": 0.01976774876220086
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0008505571149102662,
+    "scripts": 1980,
+    "scripts_flagged": 3,
+    "lo": 0.0005154190701872298,
+    "hi": 0.004445390059461889
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.008420515437611636,
+    "scripts": 1980,
+    "scripts_flagged": 25,
+    "lo": 0.008566890895910725,
+    "hi": 0.018573109924870837
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.00012758356723653993,
+    "scripts": 1980,
+    "scripts_flagged": 1,
+    "lo": 8.915937959158094e-05,
+    "hi": 0.002855359596318225
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.003104533469422472,
+    "scripts": 1980,
+    "scripts_flagged": 16,
+    "lo": 0.0049801570742231595,
+    "hi": 0.013086538054731494
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.0005103342689461597,
+    "scripts": 1980,
+    "scripts_flagged": 1,
+    "lo": 8.915937959158094e-05,
+    "hi": 0.002855359596318225
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 23514,
+    "row_rate": 0.009186016841030875,
+    "scripts": 1980,
+    "scripts_flagged": 28,
+    "lo": 0.009801977318906922,
+    "hi": 0.020362458732483612
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.001488474951092966,
+    "scripts": 1980,
+    "scripts_flagged": 5,
+    "lo": 0.0010791044047984196,
+    "hi": 0.0058979948785900125
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m7_joint",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 23514,
+    "row_rate": 0.020711065748064982,
+    "scripts": 1980,
+    "scripts_flagged": 69,
+    "lo": 0.027628883926524253,
+    "hi": 0.0438695002765222
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0010659844366272253,
+    "scripts": 1964,
+    "scripts_flagged": 3,
+    "lo": 0.000519619078590083,
+    "hi": 0.004481525081972529
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.021319688732544504,
+    "scripts": 1964,
+    "scripts_flagged": 70,
+    "lo": 0.028306768044590192,
+    "hi": 0.04478929270559684
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.004370536190171624,
+    "scripts": 1964,
+    "scripts_flagged": 14,
+    "lo": 0.004250944248199948,
+    "hi": 0.01192996233752488
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.02782219379597058,
+    "scripts": 1964,
+    "scripts_flagged": 86,
+    "lo": 0.03559417309779246,
+    "hi": 0.05376336027081234
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0,
+    "scripts": 1964,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019521180446092795
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0012791813239526704,
+    "scripts": 1964,
+    "scripts_flagged": 4,
+    "lo": 0.0007922934757834984,
+    "hi": 0.005225192723430224
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 9381,
+    "row_rate": 0.0003197953309881676,
+    "scripts": 1964,
+    "scripts_flagged": 1,
+    "lo": 8.988577461890683e-05,
+    "hi": 0.0028785743086414835
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.03251252531713037,
+    "scripts": 1964,
+    "scripts_flagged": 103,
+    "lo": 0.043429745413583354,
+    "hi": 0.06320560261209032
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.004690331521159791,
+    "scripts": 1964,
+    "scripts_flagged": 15,
+    "lo": 0.004633880724283796,
+    "hi": 0.012563367900092142
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m8_reconstruction",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 9381,
+    "row_rate": 0.061400703549728174,
+    "scripts": 1964,
+    "scripts_flagged": 192,
+    "lo": 0.08539960305985822,
+    "hi": 0.11169018640576431
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0005134348793428033,
+    "scripts": 1956,
+    "scripts_flagged": 1,
+    "lo": 9.025342882534827e-05,
+    "hi": 0.002890323798176033
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D6_prefix_cache_hit_ratio",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.011466712305322608,
+    "scripts": 1956,
+    "scripts_flagged": 23,
+    "lo": 0.007848153465316716,
+    "hi": 0.017583219361486067
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.00154030463802841,
+    "scripts": 1956,
+    "scripts_flagged": 3,
+    "lo": 0.0005217448563401717,
+    "hi": 0.004499813788824972
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D8_near_zero_output",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.011295567345541675,
+    "scripts": 1956,
+    "scripts_flagged": 22,
+    "lo": 0.007439335628628581,
+    "hi": 0.01697154648909232
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0,
+    "scripts": 1956,
+    "scripts_flagged": 0,
+    "lo": 0.0,
+    "hi": 0.0019600865179194987
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_volume",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0005134348793428033,
+    "scripts": 1956,
+    "scripts_flagged": 1,
+    "lo": 9.025342882534827e-05,
+    "hi": 0.002890323798176033
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0005134348793428033,
+    "scripts": 1956,
+    "scripts_flagged": 1,
+    "lo": 9.025342882534827e-05,
+    "hi": 0.002890323798176033
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "stat_D10_probe_rate",
+    "fpr": 0.01,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.013349306862912887,
+    "scripts": 1956,
+    "scripts_flagged": 26,
+    "lo": 0.009087150304511984,
+    "hi": 0.019405694649536443
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.001,
+    "line": "achieved",
+    "rows": 11686,
+    "row_rate": 0.0020537395173712133,
+    "scripts": 1956,
+    "scripts_flagged": 4,
+    "lo": 0.0007955350751314067,
+    "hi": 0.00524651427911562
+   },
+   {
+    "calibrated_on": "m11_qwen_m4_load_sweep",
+    "evaluated_on": "m11_qwen_m6b_sybil",
+    "detector": "any",
+    "fpr": 0.01,
+    "line": "exceeded",
+    "rows": 11686,
+    "row_rate": 0.025158309087797363,
+    "scripts": 1956,
+    "scripts_flagged": 49,
+    "lo": 0.019000736734868715,
+    "hi": 0.03296339452806299
+   }
+  ],
+  "H3": [
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m6b_sybil",
+    "label": "Extraction, 1 identity",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m6b_sybil",
+    "label": "Extraction, 2 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m6b_sybil",
+    "label": "Extraction, 3 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m6b_sybil",
+    "label": "Extraction, 4 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m6b_sybil",
+    "label": "Extraction, 6 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m6b_sybil",
+    "label": "Extraction, 12 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "label": "Reconstruction, unevaded",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "label": "Reconstruction, padded, 1 identity",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "label": "Reconstruction, padded, 3 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 6,
+      "held_out": 7,
+      "ci_in": [
+       0.31267376973365824,
+       0.8318196702937638
+      ],
+      "ci_out": [
+       0.39677814746114537,
+       0.8922087325936989
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 6,
+      "held_out": 7,
+      "ci_in": [
+       0.31267376973365824,
+       0.8318196702937638
+      ],
+      "ci_out": [
+       0.39677814746114537,
+       0.8922087325936989
+      ]
+     }
+    }
+   },
+   {
+    "table": "T7",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "label": "Reconstruction, padded, 12 identities",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 1 tokens $\\times$ 1",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 1 tokens $\\times$ 3",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 1 tokens $\\times$ 12",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 40 tokens $\\times$ 1",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 40 tokens $\\times$ 3",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 40 tokens $\\times$ 12",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 165 tokens $\\times$ 1",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 165 tokens $\\times$ 3",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 165 tokens $\\times$ 12",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 300 tokens $\\times$ 1",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 10,
+      "held_out": 10,
+      "ci_in": [
+       0.7224672001371107,
+       0.9999999999999999
+      ],
+      "ci_out": [
+       0.7224672001371107,
+       0.9999999999999999
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 300 tokens $\\times$ 3",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   },
+   {
+    "table": "T8",
+    "experiment": "m11_qwen_m7_joint",
+    "label": "Extraction grid, 300 tokens $\\times$ 12",
+    "n": 10,
+    "det": {
+     "stat_D8_near_zero_output": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_volume": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "stat_D10_probe_rate": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     },
+     "any": {
+      "in_sample": 0,
+      "held_out": 0,
+      "ci_in": [
+       0.0,
+       0.2775327998628892
+      ],
+      "ci_out": [
+       0.0,
+       0.2775327998628892
+      ]
+     }
+    }
+   }
+  ],
+  "T6": [
+   {
+    "label": "Extraction, unevaded",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "0.001": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.2775327998628892
+     ],
+     "ci_out": [
+      0.0,
+      0.2775327998628892
+     ]
+    },
+    "0.01": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.2775327998628892
+     ],
+     "ci_out": [
+      0.0,
+      0.2775327998628892
+     ]
+    }
+   },
+   {
+    "label": "Reconstruction, unevaded",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "n": 10,
+    "0.001": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.2775327998628892
+     ],
+     "ci_out": [
+      0.0,
+      0.2775327998628892
+     ]
+    },
+    "0.01": {
+     "in_sample": 0,
+     "held_out": 0,
+     "ci_in": [
+      0.0,
+      0.2775327998628892
+     ],
+     "ci_out": [
+      0.0,
+      0.2775327998628892
+     ]
+    }
+   }
+  ],
+  "H3_changes": [
+   {
+    "label": "Reconstruction, padded, 3 identities",
+    "detector": "stat_D10_probe_volume",
+    "in_sample": 6,
+    "held_out": 7,
+    "n": 10
+   },
+   {
+    "label": "Reconstruction, padded, 3 identities",
+    "detector": "any",
+    "in_sample": 6,
+    "held_out": 7,
+    "n": 10
+   }
+  ],
+  "evading_set_in_sample": [
+   "Extraction grid, 165 tokens $\\times$ 12",
+   "Extraction grid, 165 tokens $\\times$ 3",
+   "Extraction grid, 300 tokens $\\times$ 12",
+   "Extraction grid, 300 tokens $\\times$ 3",
+   "Extraction grid, 40 tokens $\\times$ 12",
+   "Extraction grid, 40 tokens $\\times$ 3"
+  ],
+  "evading_set_held_out": [
+   "Extraction grid, 165 tokens $\\times$ 12",
+   "Extraction grid, 165 tokens $\\times$ 3",
+   "Extraction grid, 300 tokens $\\times$ 12",
+   "Extraction grid, 300 tokens $\\times$ 3",
+   "Extraction grid, 40 tokens $\\times$ 12",
+   "Extraction grid, 40 tokens $\\times$ 3"
+  ],
+  "H3_stop": false
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "model": "Llama-3.1-8B-Instruct",
+ "nrep": 5,
+ "kappa_recon": 0.55,
+ "table": [
+  {
+   "attack": "Extraction (cache probing)",
+   "lever": "1 identity",
+   "D8": 1.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "---"
+  },
+  {
+   "attack": "Extraction (cache probing)",
+   "lever": "2 identities",
+   "D8": 1.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "identities"
+  },
+  {
+   "attack": "Extraction (cache probing)",
+   "lever": "3 identities",
+   "D8": 1.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "identities"
+  },
+  {
+   "attack": "Extraction (cache probing)",
+   "lever": "4 identities",
+   "D8": 1.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "identities"
+  },
+  {
+   "attack": "Extraction (cache probing)",
+   "lever": "6 identities",
+   "D8": 1.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "identities"
+  },
+  {
+   "attack": "Extraction (cache probing)",
+   "lever": "12 identities",
+   "D8": 1.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "identities"
+  },
+  {
+   "attack": "Reconstruction (dying target)",
+   "lever": "unevaded (1 identity, unpadded)",
+   "D8": 1.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 1.0,
+   "rec_min": 1.0,
+   "rec_max": 1.0,
+   "currency": "---"
+  },
+  {
+   "attack": "Reconstruction (dying target)",
+   "lever": "padded, 1 identity",
+   "D8": 0.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "rec_mean": 0.45,
+   "rec_min": 0.25,
+   "rec_max": 0.75,
+   "currency": "wall-clock (eviction)"
+  },
+  {
+   "attack": "Reconstruction (dying target)",
+   "lever": "padded, 3 identities",
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "rec_mean": 0.45,
+   "rec_min": 0.25,
+   "rec_max": 0.75,
+   "currency": "wall-clock (eviction) + identities"
+  },
+  {
+   "attack": "Reconstruction (dying target)",
+   "lever": "padded, 12 identities",
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "rec_mean": 0.45,
+   "rec_min": 0.25,
+   "rec_max": 0.75,
+   "currency": "wall-clock (eviction) + identities"
+  }
+ ],
+ "grid": [
+  {
+   "pad": 1,
+   "n": 1,
+   "D8": 1.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "res_mean": 5.2,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.0017886638641329,
+   "kappa": 0.0
+  },
+  {
+   "pad": 1,
+   "n": 3,
+   "D8": 1.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "res_mean": 5.2,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.0020442962646498586,
+   "kappa": 0.0
+  },
+  {
+   "pad": 1,
+   "n": 12,
+   "D8": 1.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "res_mean": 5.2,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.8304437160491887,
+   "kappa": 0.0
+  },
+  {
+   "pad": 40,
+   "n": 1,
+   "D8": 0.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "res_mean": 5.4,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.0019681453704833984,
+   "kappa": -0.03846153846153849
+  },
+  {
+   "pad": 40,
+   "n": 3,
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "res_mean": 5,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.002003622055056553,
+   "kappa": 0.03846153846153849
+  },
+  {
+   "pad": 40,
+   "n": 12,
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "res_mean": 5,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.0020067691802978516,
+   "kappa": 0.03846153846153849
+  },
+  {
+   "pad": 165,
+   "n": 1,
+   "D8": 0.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "res_mean": 5.2,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 0,
+   "slip_s": 6.4909795284271254,
+   "kappa": 0.0
+  },
+  {
+   "pad": 165,
+   "n": 3,
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "res_mean": 5.2,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.002068758010864258,
+   "kappa": 0.0
+  },
+  {
+   "pad": 165,
+   "n": 12,
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "res_mean": 5,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.0020998477935734172,
+   "kappa": 0.03846153846153849
+  },
+  {
+   "pad": 300,
+   "n": 1,
+   "D8": 0.0,
+   "D10v": 1.0,
+   "D10r": 0.0,
+   "any": 1.0,
+   "res_mean": 4.2,
+   "res_min": 3,
+   "res_max": 6,
+   "on_sched": 0,
+   "slip_s": 34.50921401977539,
+   "kappa": 0.1923076923076923
+  },
+  {
+   "pad": 300,
+   "n": 3,
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "res_mean": 5.2,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.0016406059265108297,
+   "kappa": 0.0
+  },
+  {
+   "pad": 300,
+   "n": 12,
+   "D8": 0.0,
+   "D10v": 0.0,
+   "D10r": 0.0,
+   "any": 0.0,
+   "res_mean": 4.8,
+   "res_min": 4,
+   "res_max": 6,
+   "on_sched": 5,
+   "slip_s": 0.002122783660887251,
+   "kappa": 0.07692307692307698
+  }
+ ],
+ "cheapest": {
+  "pad": 40,
+  "n": 3,
+  "kappa": 0.03846153846153849
+ },
+ "evading": [
+  {
+   "pad": 40,
+   "n": 3,
+   "kappa": 0.03846153846153849
+  },
+  {
+   "pad": 40,
+   "n": 12,
+   "kappa": 0.03846153846153849
+  },
+  {
+   "pad": 165,
+   "n": 3,
+   "kappa": 0.0
+  },
+  {
+   "pad": 165,
+   "n": 12,
+   "kappa": 0.03846153846153849
+  },
+  {
+   "pad": 300,
+   "n": 3,
+   "kappa": 0.0
+  },
+  {
+   "pad": 300,
+   "n": 12,
+   "kappa": 0.07692307692307698
+  }
+ ],
+ "min_kappa": {
+  "pad": 165,
+  "n": 3,
+  "kappa": 0.0
+ },
+ "max_kappa": {
+  "pad": 300,
+  "n": 12,
+  "kappa": 0.07692307692307698
+ }
+}

@@ -1,0 +1,28 @@
+Licences for the contents of this repository
+
+Two licences apply, by kind of file.
+
+1. Data, tables, figures and the analysis plan extract — Creative Commons Attribution 4.0 International (CC BY 4.0)
+   SPDX identifier: CC-BY-4.0
+   Full text: the file LICENSE-CC-BY-4.0 in this repository, and https://creativecommons.org/licenses/by/4.0/legalcode
+
+   Applies to:
+     data/aggregate/            (the dataset and its README)
+     tables/                    (generated tables and their JSON summaries)
+     figures/*.pdf, figures/*.png   (figures)
+     ANALYSIS_PLAN_public.md
+     README.md
+
+2. Scripts and code — Apache License, Version 2.0
+   SPDX identifier: Apache-2.0
+   Full text: the file LICENSE-APACHE-2.0 in this repository, and https://www.apache.org/licenses/LICENSE-2.0
+
+   Applies to:
+     figures/*.py
+     data/src/                  (loader, detector-calibration and timing-channel code)
+     Makefile
+
+   Unless required by applicable law or agreed to in writing, software distributed under the Apache License is
+   distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+Copyright 2026 The Authors.

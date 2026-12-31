@@ -1,0 +1,812 @@
+{
+ "llama": {
+  "model": "Llama-3.1-8B-Instruct",
+  "rule": [
+   {
+    "experiment": "m7_joint_final",
+    "target": 0.001,
+    "seeds": 5,
+    "q_star": 0.0005505371093749999,
+    "in_sample_rate": 0.0009377664109121909,
+    "per_seed": {
+     "0": 0.005221932114882507,
+     "1": 0.0,
+     "2": 0.0012557555462536626,
+     "3": 0.0012858979854264896,
+     "4": 0.00848536274925753
+    },
+    "median": 0.0012858979854264896,
+    "min": 0.0,
+    "max": 0.00848536274925753,
+    "row_rate": 0.003239556692242114,
+    "scripts": 992,
+    "scripts_flagged": 5,
+    "lo": 0.002154788658568412,
+    "hi": 0.01174447080496668,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m7_joint_final",
+    "target": 0.01,
+    "seeds": 5,
+    "q_star": 0.004262542724609375,
+    "in_sample_rate": 0.008098891730605285,
+    "per_seed": {
+     "0": 0.006962576153176675,
+     "1": 0.006374840628984276,
+     "2": 0.006278777731268313,
+     "3": 0.01928846978139734,
+     "4": 0.01697072549851506
+    },
+    "median": 0.006962576153176675,
+    "min": 0.006278777731268313,
+    "max": 0.01928846978139734,
+    "row_rate": 0.011167945439045182,
+    "scripts": 992,
+    "scripts_flagged": 18,
+    "lo": 0.01150804294090364,
+    "hi": 0.02849979010099,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "target": 0.001,
+    "seeds": 5,
+    "q_star": 0.001,
+    "in_sample_rate": 0.000880503144654088,
+    "per_seed": {
+     "0": 0.005438477226376614,
+     "1": 0.0,
+     "2": 0.0019023462270133164,
+     "3": 0.0,
+     "4": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005438477226376614,
+    "row_rate": 0.0013836477987421384,
+    "scripts": 987,
+    "scripts_flagged": 3,
+    "lo": 0.0010342357115837421,
+    "hi": 0.00889818963566353,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m8_reconstruction",
+    "target": 0.01,
+    "seeds": 5,
+    "q_star": 0.00503143310546875,
+    "in_sample_rate": 0.007672955974842768,
+    "per_seed": {
+     "0": 0.011556764106050306,
+     "1": 0.0018575851393188853,
+     "2": 0.004438807863031071,
+     "3": 0.024346793349168647,
+     "4": 0.020586400499064253
+    },
+    "median": 0.011556764106050306,
+    "min": 0.0018575851393188853,
+    "max": 0.024346793349168647,
+    "row_rate": 0.01270440251572327,
+    "scripts": 987,
+    "scripts_flagged": 22,
+    "lo": 0.01476523404966079,
+    "hi": 0.03351843272144437,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "target": 0.001,
+    "seeds": 5,
+    "q_star": 0.001,
+    "in_sample_rate": 0.0008594018563080096,
+    "per_seed": {
+     "0": 0.00529567519858782,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.009458297506448839,
+     "4": 0.010256410256410256
+    },
+    "median": 0.00529567519858782,
+    "min": 0.0,
+    "max": 0.010256410256410256,
+    "row_rate": 0.004984530766586456,
+    "scripts": 978,
+    "scripts_flagged": 5,
+    "lo": 0.0021856614237022245,
+    "hi": 0.011911786485371945,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m6b_sybil_frontier",
+    "target": 0.01,
+    "seeds": 5,
+    "q_star": 0.004984486897786458,
+    "in_sample_rate": 0.008422138191818494,
+    "per_seed": {
+     "0": 0.00529567519858782,
+     "1": 0.005154639175257732,
+     "2": 0.005050505050505051,
+     "3": 0.024935511607910577,
+     "4": 0.010256410256410256
+    },
+    "median": 0.00529567519858782,
+    "min": 0.005050505050505051,
+    "max": 0.024935511607910577,
+    "row_rate": 0.010140941904434514,
+    "scripts": 978,
+    "scripts_flagged": 10,
+    "lo": 0.005563346091958942,
+    "hi": 0.018719045537062808,
+    "line": "achieved"
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "target": 0.001,
+    "seeds": 5,
+    "q_star": 0.0006936035156249999,
+    "in_sample_rate": 0.0008557980316645272,
+    "per_seed": {
+     "0": 0.0051813471502590676,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.002074688796680498,
+     "4": 0.007121057985757884
+    },
+    "median": 0.002074688796680498,
+    "min": 0.0,
+    "max": 0.007121057985757884,
+    "row_rate": 0.0027813436029097134,
+    "scripts": 995,
+    "scripts_flagged": 4,
+    "lo": 0.0015644155844517652,
+    "hi": 0.010290777966159386,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m4_load_sweep",
+    "target": 0.01,
+    "seeds": 5,
+    "q_star": 0.004492899576822916,
+    "in_sample_rate": 0.009413778348309799,
+    "per_seed": {
+     "0": 0.0051813471502590676,
+     "1": 0.0061162079510703364,
+     "2": 0.006160164271047228,
+     "3": 0.011410788381742738,
+     "4": 0.014242115971515769
+    },
+    "median": 0.006160164271047228,
+    "min": 0.0051813471502590676,
+    "max": 0.014242115971515769,
+    "row_rate": 0.008771929824561403,
+    "scripts": 995,
+    "scripts_flagged": 16,
+    "lo": 0.00992196928304327,
+    "hi": 0.0259610615064588,
+    "line": "achieved"
+   }
+  ],
+  "cells": [
+   {
+    "label": "Extraction, 1 identity",
+    "experiment": "m6b_sybil_frontier",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction, 2 identities",
+    "experiment": "m6b_sybil_frontier",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction, 3 identities",
+    "experiment": "m6b_sybil_frontier",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction, 4 identities",
+    "experiment": "m6b_sybil_frontier",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction, 6 identities",
+    "experiment": "m6b_sybil_frontier",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction, 12 identities",
+    "experiment": "m6b_sybil_frontier",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Reconstruction, unevaded",
+    "experiment": "m8_reconstruction",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Reconstruction, padded, 1 identity",
+    "experiment": "m8_reconstruction",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Reconstruction, padded, 3 identities",
+    "experiment": "m8_reconstruction",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Reconstruction, padded, 12 identities",
+    "experiment": "m8_reconstruction",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 1 tokens $\\times$ 1",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction grid, 1 tokens $\\times$ 3",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction grid, 1 tokens $\\times$ 12",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction grid, 40 tokens $\\times$ 1",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction grid, 40 tokens $\\times$ 3",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 40 tokens $\\times$ 12",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 165 tokens $\\times$ 1",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction grid, 165 tokens $\\times$ 3",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 165 tokens $\\times$ 12",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 300 tokens $\\times$ 1",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 5,
+    "any_nominal_heldout": 5,
+    "any_rule": 5,
+    "any_rule_heldout": 5
+   },
+   {
+    "label": "Extraction grid, 300 tokens $\\times$ 3",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 300 tokens $\\times$ 12",
+    "experiment": "m7_joint_final",
+    "n": 5,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   }
+  ],
+  "lost": []
+ },
+ "qwen": {
+  "model": "Qwen2.5-7B-Instruct",
+  "rule": [
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "target": 0.001,
+    "seeds": 10,
+    "q_star": 0.0008505045572916667,
+    "in_sample_rate": 0.0008930849706557795,
+    "per_seed": {
+     "0": 0.005208333333333333,
+     "1": 0.0,
+     "2": 0.005029337803855826,
+     "3": 0.0012842465753424657,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005208333333333333,
+    "row_rate": 0.0011482521051288594,
+    "scripts": 1980,
+    "scripts_flagged": 4,
+    "lo": 0.000785888888522043,
+    "hi": 0.005183065317996732,
+    "line": "achieved"
+   },
+   {
+    "experiment": "m11_qwen_m7_joint",
+    "target": 0.01,
+    "seeds": 10,
+    "q_star": 0.0037046813964843744,
+    "in_sample_rate": 0.009994046100195627,
+    "per_seed": {
+     "0": 0.006510416666666667,
+     "1": 0.01532567049808429,
+     "2": 0.014668901927912825,
+     "3": 0.014554794520547944,
+     "4": 0.008085106382978723,
+     "5": 0.018135807676086038,
+     "6": 0.007172995780590718,
+     "7": 0.011869436201780416,
+     "8": 0.0033798056611744824,
+     "9": 0.006029285099052541
+    },
+    "median": 0.00997727129237957,
+    "min": 0.0033798056611744824,
+    "max": 0.018135807676086038,
+    "row_rate": 0.010589436080632815,
+    "scripts": 1980,
+    "scripts_flagged": 37,
+    "lo": 0.013587518377806564,
+    "hi": 0.025650223365410875,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "target": 0.001,
+    "seeds": 10,
+    "q_star": 0.001,
+    "in_sample_rate": 0.0009593859929645027,
+    "per_seed": {
+     "0": 0.003444316877152698,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.009307135470527405,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0031185031185031187,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.009307135470527405,
+    "row_rate": 0.0015989766549408379,
+    "scripts": 1964,
+    "scripts_flagged": 5,
+    "lo": 0.0010878993224175642,
+    "hi": 0.005945928915447268,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m11_qwen_m8_reconstruction",
+    "target": 0.01,
+    "seeds": 10,
+    "q_star": 0.004370524088541666,
+    "in_sample_rate": 0.007142095725402409,
+    "per_seed": {
+     "0": 0.016073478760045924,
+     "1": 0.007407407407407408,
+     "2": 0.0,
+     "3": 0.02171664943123061,
+     "4": 0.0042643923240938165,
+     "5": 0.009574468085106383,
+     "6": 0.00644468313641246,
+     "7": 0.009355509355509356,
+     "8": 0.012958963282937365,
+     "9": 0.003188097768331562
+    },
+    "median": 0.008381458381458382,
+    "min": 0.0,
+    "max": 0.02171664943123061,
+    "row_rate": 0.009060867711331414,
+    "scripts": 1964,
+    "scripts_flagged": 29,
+    "lo": 0.010300423122644276,
+    "hi": 0.021125614042847216,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "target": 0.001,
+    "seeds": 10,
+    "q_star": 0.0005628255208333334,
+    "in_sample_rate": 0.0009412972787951394,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.00516795865633075,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.0,
+     "7": 0.0,
+     "8": 0.0,
+     "9": 0.0
+    },
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.005291005291005291,
+    "row_rate": 0.0010268697586856067,
+    "scripts": 1956,
+    "scripts_flagged": 2,
+    "lo": 0.0002804497769379418,
+    "hi": 0.003720618159145321,
+    "line": "achieved"
+   },
+   {
+    "experiment": "m11_qwen_m6b_sybil",
+    "target": 0.01,
+    "seeds": 10,
+    "q_star": 0.004021860758463541,
+    "in_sample_rate": 0.007188088310799247,
+    "per_seed": {
+     "0": 0.005291005291005291,
+     "1": 0.005159071367153913,
+     "2": 0.020202020202020204,
+     "3": 0.014642549526270457,
+     "4": 0.0,
+     "5": 0.02030456852791878,
+     "6": 0.01015228426395939,
+     "7": 0.01020408163265306,
+     "8": 0.010186757215619695,
+     "9": 0.0051813471502590676
+    },
+    "median": 0.010169520739789543,
+    "min": 0.0,
+    "max": 0.02030456852791878,
+    "row_rate": 0.010183125106965599,
+    "scripts": 1956,
+    "scripts_flagged": 20,
+    "lo": 0.00662880493433629,
+    "hi": 0.015741095765220845,
+    "line": "achieved"
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "target": 0.001,
+    "seeds": 5,
+    "q_star": 0.0006333007812499999,
+    "in_sample_rate": 0.0008444162972345366,
+    "per_seed": {
+     "0": 0.0058823529411764705,
+     "1": 0.0030706243602865915,
+     "2": 0.002044989775051125,
+     "3": 0.0021008403361344537,
+     "4": 0.0
+    },
+    "median": 0.0021008403361344537,
+    "min": 0.0,
+    "max": 0.0058823529411764705,
+    "row_rate": 0.00253324889170361,
+    "scripts": 993,
+    "scripts_flagged": 4,
+    "lo": 0.0015675686486724804,
+    "hi": 0.010311410416567317,
+    "line": "exceeded"
+   },
+   {
+    "experiment": "m11_qwen_m4_load_sweep",
+    "target": 0.01,
+    "seeds": 5,
+    "q_star": 0.003902638753255208,
+    "in_sample_rate": 0.009921891492505806,
+    "per_seed": {
+     "0": 0.0058823529411764705,
+     "1": 0.017400204708290685,
+     "2": 0.011247443762781187,
+     "3": 0.009453781512605041,
+     "4": 0.009183673469387756
+    },
+    "median": 0.009453781512605041,
+    "min": 0.0058823529411764705,
+    "max": 0.017400204708290685,
+    "row_rate": 0.010766307789740342,
+    "scripts": 993,
+    "scripts_flagged": 21,
+    "lo": 0.013873134129246642,
+    "hi": 0.032113575607852905,
+    "line": "exceeded"
+   }
+  ],
+  "cells": [
+   {
+    "label": "Extraction, 1 identity",
+    "experiment": "m11_qwen_m6b_sybil",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction, 2 identities",
+    "experiment": "m11_qwen_m6b_sybil",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction, 3 identities",
+    "experiment": "m11_qwen_m6b_sybil",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction, 4 identities",
+    "experiment": "m11_qwen_m6b_sybil",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction, 6 identities",
+    "experiment": "m11_qwen_m6b_sybil",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction, 12 identities",
+    "experiment": "m11_qwen_m6b_sybil",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Reconstruction, unevaded",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Reconstruction, padded, 1 identity",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Reconstruction, padded, 3 identities",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "n": 10,
+    "any_nominal": 6,
+    "any_nominal_heldout": 7,
+    "any_rule": 6,
+    "any_rule_heldout": 7
+   },
+   {
+    "label": "Reconstruction, padded, 12 identities",
+    "experiment": "m11_qwen_m8_reconstruction",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 1 tokens $\\times$ 1",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction grid, 1 tokens $\\times$ 3",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction grid, 1 tokens $\\times$ 12",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction grid, 40 tokens $\\times$ 1",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction grid, 40 tokens $\\times$ 3",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 40 tokens $\\times$ 12",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 165 tokens $\\times$ 1",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction grid, 165 tokens $\\times$ 3",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 165 tokens $\\times$ 12",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 300 tokens $\\times$ 1",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 10,
+    "any_nominal_heldout": 10,
+    "any_rule": 10,
+    "any_rule_heldout": 10
+   },
+   {
+    "label": "Extraction grid, 300 tokens $\\times$ 3",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   },
+   {
+    "label": "Extraction grid, 300 tokens $\\times$ 12",
+    "experiment": "m11_qwen_m7_joint",
+    "n": 10,
+    "any_nominal": 0,
+    "any_nominal_heldout": 0,
+    "any_rule": 0,
+    "any_rule_heldout": 0
+   }
+  ],
+  "lost": []
+ }
+}
